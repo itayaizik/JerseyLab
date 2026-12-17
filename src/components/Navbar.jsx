@@ -497,7 +497,12 @@ export default function Navbar() {
             moment the page scrolled, which left it visible only in the top 24
             pixels - a message nobody saw. It is dismissible, so a visitor who
             does not want it closes it once rather than scrolling past it. */}
-        <div className={`transition-[border-radius,box-shadow] duration-300 ${floating ? 'overflow-hidden rounded-[1.375rem] shadow-float' : ''}`}>
+        {/* No overflow-hidden here: when the bar floats it clipped everything
+            that opens below it, so the account menu was cut off at the bottom
+            edge of the card. The corners are rounded on the first and last
+            child instead, which clips their backgrounds without clipping the
+            menus that hang below the header. */}
+        <div className={`transition-[border-radius,box-shadow] duration-300 ${floating ? 'rounded-[1.375rem] shadow-float [&>:first-child]:rounded-t-[1.375rem] [&>:last-child]:rounded-b-[1.375rem]' : ''}`}>
           <PromoBar />
 
           <header className={`relative bg-white ${floating ? '' : 'border-b border-brand-line'}`}>
