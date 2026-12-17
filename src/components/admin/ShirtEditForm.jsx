@@ -9,7 +9,7 @@ import { FALLBACK as IMAGE_FALLBACK } from '@/components/ui/ProductImage';
 // '2XL', not 'XXL': the canonical spelling, so the label the owner sees matches
 // the key that gets written. The legacy 'XXL' is still read, via sizeAliases.
 // No XS: the shop does not sell it.
-const sizeOptions = ['S', 'M', 'L', 'XL', '2XL', '3XL'];
+const sizeOptions = ['S', 'M', 'L', 'XL', '2XL', '3XL', '4XL'];
 // Canonical spellings - see lib/sizes. Reads tolerate the legacy 'XXL' key,
 // writes always land on '2XL', so stock can no longer be filed under a spelling
 // the storefront then fails to find.

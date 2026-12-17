@@ -1,6 +1,7 @@
 import React from 'react';
 import { KIDS_SIZES, kidsRow } from '@/lib/kidsKit';
 import { t } from '@/lib/i18n';
+import { useSizeCharts } from '@/lib/sizeCharts';
 
 // Kids sizes, chosen by the child rather than by the shirt.
 //
@@ -10,6 +11,8 @@ import { t } from '@/lib/i18n';
 // so the numbers line up in columns and can be read down.
 
 export default function KidsSizeSelector({ value, onChange, invalid = false }) {
+  // The kids sizes are edited in the admin: re-render once the saved ones load.
+  useSizeCharts();
   return (
     <div>
       <div role="group" aria-label={t('מידת ילדים', 'Kids size')} className="grid grid-cols-3 gap-2 sm:grid-cols-4">

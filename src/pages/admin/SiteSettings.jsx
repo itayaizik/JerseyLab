@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Link } from 'react-router-dom';
 import { Save, Loader2, Check, Upload, RotateCcw, ImageIcon } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { uploadErrorMessage } from '@/lib/supabaseStorage';
@@ -141,6 +142,7 @@ export default function SiteSettings() {
   );
 
   const showCard = settings.homepage_hero_card !== 'no';
+  const calculatorOn = settings.size_calculator !== 'no';
 
   return (
     <div>
@@ -213,6 +215,18 @@ export default function SiteSettings() {
         <section className="rounded-2xl border border-brand-line bg-white p-5">
           <h2 className="font-heading font-bold text-base text-chalk">טקסטים בדף הבית</h2>
           <div className="mt-4 space-y-4">{HOME_FIELDS.map(renderField)}</div>
+        </section>
+
+        <section className="rounded-2xl border border-brand-line bg-white p-5">
+          <h2 className="font-heading font-bold text-base text-chalk">מחשבון מידה</h2>
+          <p className="text-xs text-brand-navy/55 mt-1">הכלי במדריך המידות ובחלונית המידות שבדף המוצר, שמציע מידה לפי גובה ומשקל.</p>
+          <label className="mt-4 flex cursor-pointer items-center gap-3">
+            <input type="checkbox" checked={calculatorOn} onChange={e => saveNow('size_calculator', e.target.checked ? 'yes' : 'no')}
+              className="h-4 w-4 accent-[#E8622A]" />
+            <span className="text-sm text-chalk">להציג את מחשבון המידה באתר</span>
+            {savedKey === 'size_calculator' && <span className="inline-flex items-center gap-1 text-xs text-turf"><Check className="w-3.5 h-3.5" /> נשמר</span>}
+          </label>
+          <p className="text-xs text-brand-navy/50 mt-2 ms-7">נשמר מיד. את הטבלאות עצמן (כולל ילדים) עורכים ב<Link to="/admin/sizes" className="underline">ניהול &gt; מדריך מידות</Link>.</p>
         </section>
 
         <section className="rounded-2xl border border-brand-line bg-white p-5">

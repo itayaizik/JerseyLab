@@ -22,11 +22,7 @@ export default function SizeGuideDrawer({ open, onOpenChange, shirtName, default
       className="w-[min(96vw,44rem)]"
     >
       <SizeChartTabs value={tab} onChange={setTab} />
-      {(tab === 'fan' || tab === 'player') && (
-        <div className="mt-5">
-          <SizeCalculator tab={tab} />
-        </div>
-      )}
+      <SizeCalculator tab={tab} />
       <div className="mt-5">
         <SizeChartTable tab={tab} />
       </div>

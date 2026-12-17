@@ -9,7 +9,7 @@ import { stockItems, stockPayload } from '@/lib/localStock';
 import { uploadErrorMessage } from '@/lib/supabaseStorage';
 import { FALLBACK as IMAGE_FALLBACK } from '@/components/ui/ProductImage';
 
-const sizeOptions = ['S', 'M', 'L', 'XL', 'XXL', '3XL'];
+const sizeOptions = ['S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'];
 // Canonical spellings - see lib/sizes. Reads tolerate the legacy 'XXL' key,
 // writes always land on '2XL', so stock can no longer be filed under a spelling
 // the storefront then fails to find.

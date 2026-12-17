@@ -28,11 +28,7 @@ export default function SizeGuide() {
         <div className="mt-8">
           <SizeChartTabs value={tab} onChange={setTab} />
         </div>
-        {(tab === 'fan' || tab === 'player') && (
-          <div className="mt-5">
-            <SizeCalculator tab={tab} />
-          </div>
-        )}
+        <SizeCalculator tab={tab} />
         <div className="mt-5">
           <SizeChartTable tab={tab} />
         </div>

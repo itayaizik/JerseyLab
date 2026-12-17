@@ -9,12 +9,13 @@
 // Sizes are the kids table's own: 14 to 28, read by the child's height rather
 // than by S/M/L.
 
-import { KIDS_ROWS } from '@/lib/sizeCharts';
+import { KIDS_ROWS, KIDS_SIZES } from '@/lib/sizeCharts';
 import { t } from '@/lib/i18n';
 
 export const KIDS_PRICE = 100;
 
-export const KIDS_SIZES = KIDS_ROWS.map(row => row.size);
+// Re-exported: the list is edited in the admin, so it lives with the tables.
+export { KIDS_SIZES };
 
 // What the order says the customer bought, in the free-text line the admin and
 // the supplier both read.
