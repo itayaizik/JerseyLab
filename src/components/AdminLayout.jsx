@@ -1,6 +1,6 @@
 import React from 'react';
 import { Outlet, Link, useLocation } from 'react-router-dom';
-import { Gift, Plane, LayoutDashboard, PlusCircle, Shirt, Users, Star, HelpCircle, Settings, ArrowRight, BarChart2, TrendingUp, Layout, Upload, Mail, Megaphone, History, Ticket, ShoppingCart, Zap } from 'lucide-react';
+import { Gift, Plane, LayoutDashboard, PlusCircle, Shirt, Users, Star, HelpCircle, Settings, ArrowRight, BarChart2, TrendingUp, Layout, Upload, Mail, Megaphone, History, Ticket, ShoppingCart, Zap, Ruler, Wallet } from 'lucide-react';
 
 const adminLinks = [
   { to: '/admin', label: 'דשבורד', icon: LayoutDashboard },
@@ -15,6 +15,8 @@ const adminLinks = [
   { to: '/admin/mystery-box', label: 'מיסטרי בוקס', icon: Gift },
   { to: '/admin/reviews', label: 'ביקורות וצילומים', icon: Star },
   { to: '/admin/coupons', label: 'קופונים', icon: Ticket },
+  { to: '/admin/credits', label: 'קרדיטים', icon: Wallet },
+  { to: '/admin/sizes', label: 'מדריך מידות', icon: Ruler },
   { to: '/admin/faq', label: 'שאלות ותשובות', icon: HelpCircle },
   { to: '/admin/home-sections', label: 'עריכת דף הבית', icon: Layout },
   { to: '/admin/banners', label: 'באנרים והודעות', icon: Megaphone },

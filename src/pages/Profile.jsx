@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import LiquidButton from '@/components/shop/LiquidButton';
 import { useNavigate, Link } from 'react-router-dom';
-import { Heart, MessageCircle, LogOut, Package, Check } from 'lucide-react';
+import { Heart, MessageCircle, LogOut, Package, Check, Wallet } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import ProductImage from '@/components/ui/ProductImage';
 import EmptyState from '@/components/ui/EmptyState';
@@ -12,6 +12,7 @@ import { shirtBasePrice } from '@/lib/cart';
 import { BOX_TYPES } from '@/lib/mysteryBox';
 import { t, isEn } from '@/lib/i18n';
 import { shirtName } from '@/lib/english';
+import { useCreditConfig, useCreditBalance, REASON_LABELS } from '@/lib/credits';
 
 // An order moves through these three states; the badge alone did not tell a
 // customer whether anything was still going to happen.
@@ -37,6 +38,57 @@ function requestName(request, shirt) {
   if (!isEn || !name.startsWith('מיסטרי בוקס')) return name;
   const box = BOX_TYPES.find(b => name.endsWith(b.label));
   return box ? `Mystery Box — ${box.labelEn}` : 'Mystery Box';
+}
+
+// The customer's store credit: what they have, and how it came and went. Shown
+// once the shop has switched credit on, or to anyone who already holds some.
+function CreditSection({ user }) {
+  const cfg = useCreditConfig();
+  const [balance] = useCreditBalance(user);
+  const [history, setHistory] = useState([]);
+
+  useEffect(() => {
+    if (!user) return;
+    base44.entities.CreditLedger.list('-created_date', 15).then(setHistory).catch(() => setHistory([]));
+  }, [user]);
+
+  if (balance == null || (!cfg.enabled && !history.length)) return null;
+
+  return (
+    <section className="mt-4 rounded-3xl bg-brand-mist p-6" aria-labelledby="credit-heading">
+      <div className="flex items-start justify-between gap-4">
+        <div>
+          <h2 id="credit-heading" className="text-sm text-brand-navy/55">{t('הקרדיט שלי', 'My credit')}</h2>
+          <p className="mt-1 text-3xl font-bold tabular-nums text-brand-navy">₪{balance}</p>
+          <p className="mt-2 max-w-md text-[13px] leading-relaxed text-brand-navy/60">
+            {cfg.enabled
+              ? t(`על כל הזמנה שהושלמה מקבלים ${cfg.earnPercent}% קרדיט. אפשר לנצל אותו בסל, עד ${cfg.maxPercent}% מערך ההזמנה.`,
+                  `Every completed order earns ${cfg.earnPercent}% credit. Use it in the cart, up to ${cfg.maxPercent}% of an order.`)
+              : t('הקרדיט שצברתם שמור אצלנו.', 'The credit you have earned is kept for you.')}
+          </p>
+        </div>
+        <Wallet className="h-6 w-6 flex-shrink-0 text-brand-orange-ink" aria-hidden="true" />
+      </div>
+      {history.length > 0 && (
+        <ul className="mt-4 divide-y divide-brand-line rounded-2xl bg-white px-4">
+          {history.map(row => {
+            const amount = Number(row.amount);
+            return (
+              <li key={row.id} className="flex items-center justify-between gap-3 py-3 text-[14px]">
+                <span className="min-w-0">
+                  <span className="block truncate text-brand-navy">{(REASON_LABELS[row.reason] || REASON_LABELS.manual)()}</span>
+                  <span className="block text-[12px] text-brand-navy/50">{formatDate(row.created_date, '')}{row.note ? ` · ${row.note}` : ''}</span>
+                </span>
+                <span className={`flex-shrink-0 font-semibold tabular-nums ${amount > 0 ? 'text-emerald-700' : 'text-brand-navy'}`}>
+                  {amount > 0 ? '+' : '-'}₪{Math.abs(amount)}
+                </span>
+              </li>
+            );
+          })}
+        </ul>
+      )}
+    </section>
+  );
 }
 
 export default function Profile() {
@@ -172,6 +224,8 @@ export default function Profile() {
           </div>
         </Link>
       </div>
+
+      <CreditSection user={user} />
 
       <section id="requests" className="mt-12 scroll-mt-28" aria-labelledby="requests-heading">
         <div className="mb-6 flex items-center justify-between">

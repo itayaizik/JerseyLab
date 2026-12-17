@@ -7,15 +7,20 @@ import { formatDate, dateSortValue } from '@/lib/dates';
 import { parseEditLog, parseOrderItem } from '@/lib/orderItems';
 import OrderEditor, { NotifyCustomerPanel } from '@/components/admin/OrderEditor';
 import { inviteForOrder, reviewRequestText } from '@/lib/reviewInvites';
+import { supabase } from '@/lib/supabase';
+import { siteCreditSettings, creditEarned } from '@/lib/credits';
 
 // The order's total from each item's final price, and what coupons took off.
 // A coupon is written into each discounted item as "קופון: CODE (-₪N)".
-const COUPON_RE = /^קופון:s*(.+?)s*(-₪s*(d+(?:.d+)?))$/;
+const COUPON_RE = /^קופון:\s*(.+?)\s*\(-₪\s*(\d+(?:\.\d+)?)\)$/;
+// Store credit is written the same way: "קרדיט: -₪N".
+const CREDIT_RE = /^קרדיט:\s*-₪\s*(\d+(?:\.\d+)?)$/;
 
 function orderSummary(items) {
   let total = 0;
   let unpriced = 0;
   const coupons = new Map();
+  let credit = 0;
   for (const r of items) {
     const parsed = parseOrderItem(r);
     if (parsed.price === null) unpriced += 1;
@@ -23,14 +28,16 @@ function orderSummary(items) {
     for (const part of parsed.other) {
       const m = part.match(COUPON_RE);
       if (m) coupons.set(m[1], (coupons.get(m[1]) || 0) + Number(m[2]));
+      const c = part.match(CREDIT_RE);
+      if (c) credit += Number(c[1]);
     }
   }
-  const discount = [...coupons.values()].reduce((a, b) => a + b, 0);
-  return { total, unpriced, discount, coupons: [...coupons.entries()] };
+  const discount = [...coupons.values()].reduce((a, b) => a + b, 0) + credit;
+  return { total, unpriced, discount, credit, coupons: [...coupons.entries()] };
 }
 
 function OrderSummary({ items }) {
-  const { total, unpriced, discount, coupons } = orderSummary(items);
+  const { total, unpriced, discount, credit, coupons } = orderSummary(items);
   return (
     <div className="mb-3 flex flex-wrap items-baseline gap-x-4 gap-y-1 border-t border-brand-line pt-2 text-sm">
       <span className="font-heading font-bold text-chalk">
@@ -44,6 +51,9 @@ function OrderSummary({ items }) {
               קופון {code}: <span className="font-mono">-₪{amount}</span>
             </span>
           ))}
+          {credit > 0 && (
+            <span className="text-xs text-emerald-600">קרדיט: <span className="font-mono">-₪{credit}</span></span>
+          )}
         </>
       )}
       {unpriced > 0 && (
@@ -67,6 +77,7 @@ export default function ManageRequests() {
   const [shirts, setShirts] = useState([]);
   const [loading, setLoading] = useState(true);
   const [statusFilter, setStatusFilter] = useState('');
+  const [creditNotice, setCreditNotice] = useState('');
   const [editingKey, setEditingKey] = useState(null);
   const [notice, setNotice] = useState(null); // { groupKey, payload } after an edit is saved
   const [copiedId, setCopiedId] = useState(null);
@@ -115,10 +126,27 @@ export default function ManageRequests() {
     }
   };
 
+  // Completing an order earns its customer store credit, once - the ledger
+  // refuses a second reward for the same order, so changing the status back and
+  // forth cannot pay twice. A guest has no account to put it in.
+  const awardCredit = async (groupItems) => {
+    try {
+      const cfg = await siteCreditSettings();
+      if (!cfg.enabled || !cfg.earnPercent) return;
+      const first = groupItems[0];
+      if (!first.order_id || !first.user_id) return;
+      const amount = creditEarned(orderSummary(groupItems).total, cfg.earnPercent);
+      if (amount <= 0) return;
+      const { data } = await supabase.rpc('admin_award_order_credits', { p_order_id: first.order_id, p_amount: amount });
+      if (data?.ok) setCreditNotice(`נוסף ללקוח קרדיט של ₪${amount} על ההזמנה (${cfg.earnPercent}%).`);
+    } catch { /* the status is saved; the credit can still be added by hand in ניהול > קרדיטים */ }
+  };
+
   const handleStatusChange = async (groupItems, status) => {
     const ids = groupItems.map(r => r.id);
     await Promise.all(ids.map(id => base44.entities.InterestRequest.update(id, { status })));
     setRequests(p => p.map(r => ids.includes(r.id) ? { ...r, status } : r));
+    if (status === 'closed') await awardCredit(groupItems);
   };
 
   const handleDeleteGroup = async (groupItems) => {
@@ -212,6 +240,13 @@ export default function ManageRequests() {
         <MessageCircle className="w-6 h-6" />
         הזמנות
       </h1>
+
+      {creditNotice && (
+        <div role="status" className="rounded-xl mb-4 flex items-center justify-between gap-3 border border-emerald-300 bg-emerald-50 px-4 py-2.5 text-sm text-emerald-800">
+          {creditNotice}
+          <button type="button" onClick={() => setCreditNotice('')} className="text-xs underline">סגירה</button>
+        </div>
+      )}
 
       <div className="flex gap-3 mb-6">
         {['', 'new', 'contacted', 'closed'].map(s => (

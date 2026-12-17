@@ -75,6 +75,8 @@ const SalesReport = lazy(() => import('@/pages/admin/SalesReport'));
 const ManageHomeSections = lazy(() => import('@/pages/admin/ManageHomeSections'));
 const ManageBanners = lazy(() => import('@/pages/admin/ManageBanners'));
 const RecoverUploads = lazy(() => import('@/pages/admin/RecoverUploads'));
+const ManageSizes = lazy(() => import('@/pages/admin/ManageSizes'));
+const ManageCredits = lazy(() => import('@/pages/admin/ManageCredits'));
 
 function Spinner() {
   return <div className="mx-auto h-8 w-8 animate-spin rounded-full border-4 border-brand-mist-dark border-t-brand-orange"></div>;
@@ -173,6 +175,8 @@ const AuthenticatedApp = () => {
           <Route path="/admin/sales" element={<SalesReport />} />
           <Route path="/admin/home-sections" element={<ManageHomeSections />} />
           <Route path="/admin/recover-uploads" element={<RecoverUploads />} />
+          <Route path="/admin/sizes" element={<ManageSizes />} />
+          <Route path="/admin/credits" element={<ManageCredits />} />
         </Route>
       </Route>
     </Routes>

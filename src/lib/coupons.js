@@ -99,6 +99,32 @@ function eligible(item, coupon) {
 
 const shekels = (n) => `₪${Number(n)}`;
 
+// Writes a discount into the order: each item's share, in whole shekels, comes
+// off its price, with what rounding leaves over going to the last one, so the
+// shares add up to the discount exactly. `describe(share)` is the line that
+// tells the admin and the customer what took the money off. Shared by coupons
+// and store credit, which are two ways of arriving at the same thing.
+export function spreadDiscount(items, indexes, discount, subtotal, describe) {
+  const shares = new Map();
+  let given = 0;
+  indexes.forEach((i, n) => {
+    const share = n === indexes.length - 1
+      ? discount - given
+      : Math.floor(discount * cartItemTotal(items[i]) / subtotal);
+    shares.set(i, share);
+    given += share;
+  });
+  return items.map((item, i) => {
+    const share = shares.get(i);
+    if (!share) return item;
+    return {
+      ...item,
+      unitPrice: cartItemTotal(item) - share,
+      details: [...(item.details || []), describe(share)],
+    };
+  });
+}
+
 // What the coupon does to this cart:
 // { discount, items, message } - `items` is the cart with the discount written
 // into each item's price, `message` says why there is no discount when there
@@ -136,29 +162,7 @@ export function applyCoupon(cart, coupon) {
   discount = Math.max(0, Math.min(Math.round(discount), subtotal));
   if (!discount) return { discount: 0, items, message: '' };
 
-  // Each item's share, in whole shekels, with what rounding leaves over going
-  // to the last one, so the shares add up to the discount exactly.
-  const shares = new Map();
-  let given = 0;
-  indexes.forEach((i, n) => {
-    const share = n === indexes.length - 1
-      ? discount - given
-      : Math.floor(discount * cartItemTotal(items[i]) / subtotal);
-    shares.set(i, share);
-    given += share;
-  });
-
-  const priced = items.map((item, i) => {
-    const share = shares.get(i);
-    if (!share) return item;
-    return {
-      ...item,
-      unitPrice: cartItemTotal(item) - share,
-      details: [...(item.details || []), {
-        label: 'קופון', labelEn: 'Coupon',
-        value: `${coupon.code} (-₪${share})`,
-      }],
-    };
-  });
+  const priced = spreadDiscount(items, indexes, discount, subtotal,
+    share => ({ label: 'קופון', labelEn: 'Coupon', value: `${coupon.code} (-₪${share})` }));
   return { discount, items: priced, message: '' };
 }

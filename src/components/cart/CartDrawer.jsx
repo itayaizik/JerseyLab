@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import LiquidButton from '@/components/shop/LiquidButton';
-import { Check, Loader2, ShoppingBag, Trash2, MessageCircle, Instagram, Mail, ChevronRight, Ticket, X } from 'lucide-react';
+import { Check, Loader2, ShoppingBag, Trash2, MessageCircle, Instagram, Mail, ChevronRight, Ticket, X, Wallet } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import SideDrawer from '@/components/shop/SideDrawer';
 import ProductImage from '@/components/ui/ProductImage';
@@ -17,6 +17,7 @@ import { getCart, setCart, cartItemTotal, cartTotal, EXTRA_PRICES, PATCHES_LABEL
 import { MYSTERY_BOX_ID } from '@/lib/mysteryBox';
 import { checkCoupon, redeemCoupon, applyCoupon, normalizeCode, normalizePhone } from '@/lib/coupons';
 import { recordCart, recordReachedCheckout, recordStoppedAt, recordOrdered } from '@/lib/cartSession';
+import { useCreditConfig, useCreditBalance, applyCredits, maxUsable, spendCredits, refundCredits, creditReason } from '@/lib/credits';
 import { t } from '@/lib/i18n';
 
 // The cart, as a drawer from the side of the screen: the bag, then the contact
@@ -103,19 +104,48 @@ function CouponBox({ coupon, pricing, onApply, onRemove }) {
   );
 }
 
-// Subtotal and discount above the total, only when a coupon takes something off.
-function DiscountLines({ subtotal, pricing }) {
-  if (!pricing.discount) return null;
+// Store credit, offered to a signed-in customer who has some: a switch, and how
+// much of it this order can use.
+function CreditBox({ balance, usable, checked, onChange }) {
+  return (
+    <label className="flex cursor-pointer items-center gap-3 rounded-2xl bg-brand-mist px-3 py-2.5">
+      <input type="checkbox" checked={checked} onChange={e => onChange(e.target.checked)} className="h-4 w-4 flex-shrink-0 accent-brand-orange" />
+      <Wallet className="h-4 w-4 flex-shrink-0 text-brand-orange-ink" aria-hidden="true" />
+      <span className="min-w-0 flex-1 text-[14px] text-brand-navy">
+        {t(`להשתמש בקרדיט (יתרה ₪${balance})`, `Use my credit (balance ₪${balance})`)}
+        <span className="block text-[12px] text-brand-navy/55">
+          {usable > 0
+            ? t(`בהזמנה הזו אפשר לנצל ₪${usable}`, `This order can use ₪${usable}`)
+            : t('אין מה לנצל בהזמנה הזו', 'Nothing to use on this order')}
+        </span>
+      </span>
+      {checked && usable > 0 && <span className="text-[13px] font-semibold text-emerald-700 dark:text-emerald-400">-₪{usable}</span>}
+    </label>
+  );
+}
+
+// Subtotal and discounts above the total, only when a coupon or credit takes
+// something off.
+function DiscountLines({ subtotal, pricing, creditDiscount = 0 }) {
+  if (!pricing.discount && !creditDiscount) return null;
   return (
     <dl className="space-y-1 text-[14px]">
       <div className="flex justify-between text-brand-navy/65">
         <dt>{t('לפני הנחה', 'Before discount')}</dt>
         <dd className="tabular-nums">₪{subtotal}</dd>
       </div>
-      <div className="flex justify-between font-semibold text-emerald-700 dark:text-emerald-400">
-        <dt>{t('הנחת קופון', 'Coupon discount')}</dt>
-        <dd className="tabular-nums">-₪{pricing.discount}</dd>
-      </div>
+      {pricing.discount > 0 && (
+        <div className="flex justify-between font-semibold text-emerald-700 dark:text-emerald-400">
+          <dt>{t('הנחת קופון', 'Coupon discount')}</dt>
+          <dd className="tabular-nums">-₪{pricing.discount}</dd>
+        </div>
+      )}
+      {creditDiscount > 0 && (
+        <div className="flex justify-between font-semibold text-emerald-700 dark:text-emerald-400">
+          <dt>{t('קרדיט', 'Credit')}</dt>
+          <dd className="tabular-nums">-₪{creditDiscount}</dd>
+        </div>
+      )}
     </dl>
   );
 }
@@ -225,6 +255,12 @@ export default function CartDrawer({ open, onClose, user }) {
   // knows a request is not a purchase.
   const [acknowledged, setAcknowledged] = useState(false);
   const [fulfilment, setFulfilment] = useState('delivery'); // 'delivery' | 'pickup'
+  // Store credit: shown only to a signed-in customer, and only once the shop
+  // has switched it on (ניהול > קרדיטים).
+  const creditCfg = useCreditConfig();
+  const [balanceKey, setBalanceKey] = useState(0);
+  const [balance] = useCreditBalance(creditCfg.enabled ? user : null, balanceKey);
+  const [useCredit, setUseCredit] = useState(true);
 
   useEffect(() => {
     const handler = () => setCartState(getCart());
@@ -287,10 +323,14 @@ export default function CartDrawer({ open, onClose, user }) {
 
   const subtotal = cartTotal(cart);
   const pricing = applyCoupon(cart, coupon);
-  // After the coupon: a discount comes off the shirts, not off the courier.
-  // The threshold reads the discounted total, because that is what the
-  // customer is actually paying.
-  const itemsTotal = cartTotal(pricing.items);
+  // After the coupon, so credit pays for what the coupon left.
+  const creditAvailable = creditCfg.enabled && balance > 0;
+  const creditUsable = creditAvailable ? maxUsable(balance, cartTotal(pricing.items), creditCfg.maxPercent) : 0;
+  const credit = applyCredits(pricing.items, useCredit ? creditUsable : 0);
+  // After the coupon and the credit: a discount comes off the shirts, not off
+  // the courier. The threshold reads the discounted total, because that is what
+  // the customer is actually paying.
+  const itemsTotal = cartTotal(credit.items);
   const deliveryFee = deliveryFeeFor(itemsTotal, fulfilment);
   const total = itemsTotal + deliveryFee;
   const count = cart.length;
@@ -338,6 +378,24 @@ export default function CartDrawer({ open, onClose, user }) {
       }
       order = applyCoupon(cart, recheck.coupon);
     }
+    // Credit is spent before the order is saved, and given back below if the
+    // save fails, so a failed order never costs a customer their credit.
+    const orderId = crypto.randomUUID();
+    let creditUsed = 0;
+    if (creditAvailable && useCredit) {
+      const amount = maxUsable(balance, cartTotal(order.items), creditCfg.maxPercent);
+      if (amount > 0) {
+        const spent = await spendCredits(orderId, amount);
+        if (!spent?.ok) {
+          setCartError(creditReason(spent?.reason));
+          setBalanceKey(k => k + 1);
+          setSubmitting(false);
+          return;
+        }
+        creditUsed = amount;
+        order = { ...order, items: applyCredits(order.items, amount).items };
+      }
+    }
     const orderItemsTotal = cartTotal(order.items);
     const orderDelivery = deliveryFeeFor(orderItemsTotal, fulfilment);
     const fulfilmentLabel = fulfilment === 'pickup'
@@ -349,7 +407,6 @@ export default function CartDrawer({ open, onClose, user }) {
       // Every item from this checkout shares one order_id so the admin
       // panel can show them as a single grouped order instead of N
       // disconnected rows, even though each item is still its own row.
-      const orderId = crypto.randomUUID();
       let firstRow = true;
       for (const item of order.items) {
         const extras = (item.extras || []).map(x => `${x.label} (+₪${x.price})`);
@@ -396,7 +453,8 @@ export default function CartDrawer({ open, onClose, user }) {
 
       sendOrderConfirmation({
         email, fullName, orderId, items: order.items, total: orderTotal,
-        discount: order.discount, couponCode: order.discount > 0 ? coupon.code : '',
+        discount: order.discount + creditUsed,
+        couponCode: [order.discount > 0 ? coupon.code : '', creditUsed > 0 ? 'קרדיט' : ''].filter(Boolean).join(' + '),
       })
         .catch(() => {});
 
@@ -415,7 +473,9 @@ export default function CartDrawer({ open, onClose, user }) {
       setCoupon(null);
       setAcknowledged(false);
       setSubmitted(true);
+      if (creditUsed > 0) setBalanceKey(k => k + 1);
     } catch (err) {
+      if (creditUsed > 0) { await refundCredits(orderId); setBalanceKey(k => k + 1); }
       setCartError(friendlyError(err, t('שליחת הבקשה נכשלה. נסו שוב בעוד רגע.', "We couldn't send your order. Please try again in a moment.")));
     } finally {
       setSubmitting(false);
@@ -480,9 +540,12 @@ export default function CartDrawer({ open, onClose, user }) {
     footer = (
       <div>
         <CouponBox coupon={coupon} pricing={pricing} onApply={setCoupon} onRemove={() => setCoupon(null)} />
+        {creditAvailable && (
+          <div className="mt-3"><CreditBox balance={balance} usable={creditUsable} checked={useCredit} onChange={setUseCredit} /></div>
+        )}
         <p className="mt-3 text-[13px] text-brand-navy/55">{t('התשלום מתואם איתכם אחרי ההזמנה. באתר לא מתבצע תשלום.', 'Payment is arranged with you after you order. Nothing is charged on the site.')}</p>
         <div className="mt-3 border-t border-brand-line pt-3">
-          <DiscountLines subtotal={subtotal} pricing={pricing} />
+          <DiscountLines subtotal={subtotal} pricing={pricing} creditDiscount={credit.discount} />
         </div>
         <div className="mt-1 flex items-baseline justify-between">
           <span className="text-xl font-bold text-brand-navy">{t('סה״כ', 'Total')}</span>
@@ -587,7 +650,7 @@ export default function CartDrawer({ open, onClose, user }) {
     footer = (
       <div>
         <div className="mt-3 border-t border-brand-line pt-3">
-          <DiscountLines subtotal={subtotal} pricing={pricing} />
+          <DiscountLines subtotal={subtotal} pricing={pricing} creditDiscount={credit.discount} />
           <div className="flex items-baseline justify-between text-[13px] text-brand-navy/70">
             <span>{fulfilment === 'pickup' ? t(PICKUP_LABEL, 'Pick up in Kiryat Ono') : t(DELIVERY_LABEL, 'Delivered')}</span>
             <span className="tabular-nums">{deliveryFee ? `₪${deliveryFee}` : t('חינם', 'Free')}</span>
