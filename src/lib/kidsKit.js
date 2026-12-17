@@ -3,7 +3,7 @@
 // A child's shirt is not a men's shirt in a smaller size. It comes as a set
 // with matching shorts and nothing else - no long sleeve, no patches, no
 // player version - so the choices a grown-up gets would all be choices that
-// cannot be made. It is one price, ₪100, whatever goes on it, and the name and
+// cannot be made. It is one price, ₪115, whatever goes on it, and the name and
 // number on the back are included rather than charged for.
 //
 // Sizes are the kids table's own: 14 to 28, read by the child's height rather
@@ -12,7 +12,7 @@
 import { KIDS_ROWS, KIDS_SIZES } from '@/lib/sizeCharts';
 import { t } from '@/lib/i18n';
 
-export const KIDS_PRICE = 100;
+export const KIDS_PRICE = 115;
 
 // Re-exported: the list is edited in the admin, so it lives with the tables.
 export { KIDS_SIZES };

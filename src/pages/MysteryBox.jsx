@@ -13,8 +13,8 @@ export default function MysteryBox() {
       <Seo
         title={t('מיסטרי בוקס - JerseyLab', 'Mystery Box - JerseyLab')}
         description={t(
-          'מיסטרי בוקס של JerseyLab: חולצת כדורגל מפתיעה לפי סגנון ומידה שתבחר. רגיל ₪70, רטרו ₪80, מונדיאל ₪70. אפשר לסמן קבוצות וצבעים שלא תרצה לקבל.',
-          "JerseyLab's Mystery Box: a surprise football shirt in the style and size you choose. Regular ₪70, retro ₪80, World Cup ₪70. Rule out teams and colours you don't want.",
+          'מיסטרי בוקס של JerseyLab: חולצת כדורגל מפתיעה לפי סגנון ומידה שתבחר. רגיל ₪70, רטרו ₪90, מונדיאל ₪70. אפשר לסמן קבוצות וצבעים שלא תרצה לקבל.',
+          "JerseyLab's Mystery Box: a surprise football shirt in the style and size you choose. Regular ₪70, retro ₪90, World Cup ₪70. Rule out teams and colours you don't want.",
         )}
         canonicalPath="/mystery-box"
       />

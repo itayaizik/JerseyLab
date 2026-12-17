@@ -49,27 +49,27 @@ export const FAQ_EN = [
   {
     id: 'en-shipping',
     question: 'What does shipping cost and how long does it take?',
-    answer: 'Delivery is 20 ₪, and free on orders over 250 ₪. You choose in the cart between delivery and collecting from Kiryat Ono, which is free, and the total updates as you choose. A shirt held in Israel arrives within 7 working days; a made-to-order shirt within 3 weeks.',
+    answer: 'Delivery is 25 ₪, and free on orders over 250 ₪. You choose in the cart between delivery and collecting from Kiryat Ono, which is free, and the total updates as you choose. A shirt held in Israel arrives within 7 working days; a made-to-order shirt within 3 weeks.',
   },
   {
     id: 'en-fan-player',
     question: 'What is the difference between the fan and player versions?',
-    answer: 'The fan version is the regular shirt: standard fabric and a more comfortable cut. The player version is what the players wear on the pitch - lighter, more breathable fabric and a closer fit. It costs 20 ₪ more, and if you are between sizes, take the larger one.',
+    answer: 'The fan version is the regular shirt: standard fabric and a more comfortable cut. The player version is what the players wear on the pitch - lighter, more breathable fabric and a closer fit. It costs 25 ₪ more, and if you are between sizes, take the larger one.',
   },
   {
     id: 'en-printing',
     question: 'Can I have a name and number printed on the back?',
-    answer: 'Yes, for 10 ₪. Choose "Custom print" on the product page and enter the name in Latin letters along with the number. On kids kits the printing is included in the price.',
+    answer: 'Yes, for 20 ₪. Choose "Custom print" on the product page and enter the name in Latin letters along with the number. On kids kits the printing is included in the price.',
   },
   {
     id: 'en-kids',
     question: 'Do you have shirts for children?',
-    answer: 'Yes. Choose "Kids" on the product page and the sizes switch to kids sizes by height, from 14 to 28. A kids kit is the shirt with matching shorts, costs 100 ₪, and the name and number are included. Kids kits are not available for retro designs or for shirts held in stock in Israel.',
+    answer: 'Yes. Choose "Kids" on the product page and the sizes switch to kids sizes by height, from 14 to 28. A kids kit is the shirt with matching shorts, costs 115 ₪, and the name and number are included. Kids kits are not available for retro designs or for shirts held in stock in Israel.',
   },
   {
     id: 'en-authentic',
     question: 'Are the shirts authentic?',
-    answer: 'No, and we say so plainly: we sell high-quality replicas. An official shirt from a big club costs around 350 to 500 ₪ in Israel; ours cost 70 to 80 ₪. What we do promise: good fabric, crests that stay put after a wash, and sizes that match the chart on the site.',
+    answer: 'No, and we say so plainly: we sell high-quality replicas. An official shirt from a big club costs around 350 to 500 ₪ in Israel; ours cost 70 to 90 ₪. What we do promise: good fabric, crests that stay put after a wash, and sizes that match the chart on the site.',
   },
   {
     id: 'en-mystery',
@@ -84,7 +84,7 @@ export const FAQ_EN = [
   {
     id: 'en-patches',
     question: 'What are the patches on the sleeve?',
-    answer: "They are the competition's own badges, worn for that competition's matches - the Premier League lion, the Champions League starball, and so on. You can add the ones that match your shirt for 5 ₪. Our guide explains which badge belongs to which league.",
+    answer: "They are the competition's own badges, worn for that competition's matches - the Premier League lion, the Champions League starball, and so on. You can add the ones that match your shirt for 10 ₪. Our guide explains which badge belongs to which league.",
   },
   {
     id: 'en-retro-extras',

@@ -82,7 +82,7 @@ export default function MysteryBoxFields({ box, onChange, fid, missingSize = fal
 
       <div>
         <p className="mb-2 text-sm font-medium text-brand-navy/70">{t('תוספות', 'Extras')}</p>
-        {/* A kids box is a kit: the shorts and the printing are in the ₪100,
+        {/* A kids box is a kit: the shorts and the printing are in the ₪115,
             and there is no long-sleeved version to offer. */}
         {kids && (
           <div className="mb-2 rounded-2xl border border-brand-orange/40 bg-brand-orange-soft/50 p-3">

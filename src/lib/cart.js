@@ -35,11 +35,11 @@ export function openCart() {
 }
 
 // What the configurator charges for each extra.
-export const EXTRA_PRICES = { name: 10, player: 20, patches: 5, longSleeve: 20, shorts: 40 };
+export const EXTRA_PRICES = { name: 20, player: 25, patches: 10, longSleeve: 20, shorts: 40 };
 
 // Getting it to you: delivered for a flat fee, or collected for nothing.
 // business.js prints the same number on the shipping policy - change both.
-export const DELIVERY_PRICE = 20;
+export const DELIVERY_PRICE = 25;
 // The order value that earns free delivery. business.js prints it on the
 // product pages and the shipping policy; this is the one that decides.
 export const FREE_DELIVERY_ABOVE = 250;
@@ -62,7 +62,7 @@ export const SHORTS_LABEL = 'מכנס קצר';
 
 // What a shirt costs before extras.
 //
-// Retro shirts are never under ₪80 and new ones never under ₪70. This rule was
+// Retro shirts are never under ₪90 and new ones never under ₪70. This rule was
 // written out separately in two modals while the product page and the cards
 // printed the stored price, so a retro shirt stored at 70 read ₪70 everywhere
 // the customer looked and more in the cart. Everything that shows a price reads
@@ -70,7 +70,7 @@ export const SHORTS_LABEL = 'מכנס קצר';
 export function shirtBasePrice(shirt) {
   if (!shirt) return 0;
   const price = Number(shirt.sale_price) || Number(shirt.price) || 0;
-  const floor = shirt.is_retro ? 80 : (shirt.is_new || shirt.condition === 'new') ? 70 : 0;
+  const floor = shirt.is_retro ? 90 : (shirt.is_new || shirt.condition === 'new') ? 70 : 0;
   // A shirt listed under a player comes with his name and number on the back.
   // That is the whole reason it is listed separately from the plain shirt, so
   // the printing is in the price rather than an extra to remember.

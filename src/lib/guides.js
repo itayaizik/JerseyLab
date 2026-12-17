@@ -18,7 +18,7 @@ export const GUIDES = [
           "title": "How to Tell an Original Football Shirt from a Replica | JerseyLab",
           "h1": "How to tell an original football shirt",
           "description": "How to tell an original football shirt from a replica: the label, the stitching, the crest, the fabric and the price. Straight answers, no tricks.",
-          "intro": "Every fan about to buy a shirt runs into the same question: what separates the €120 shirt from the ₪80 one, and how do you know what you are actually buying. These are the signs that really tell them apart.",
+          "intro": "Every fan about to buy a shirt runs into the same question: what separates the €120 shirt from the ₪70 one, and how do you know what you are actually buying. These are the signs that really tell them apart.",
           "sections": [
                 {
                       "h2": "The inner label",
@@ -47,13 +47,13 @@ export const GUIDES = [
                 {
                       "h2": "The price",
                       "paragraphs": [
-                            "An original shirt from a big club costs around ₪350 to ₪500 in Israel. That gap explains itself: a shirt at ₪80 is a replica, and this is the simplest sign of them all."
+                            "An original shirt from a big club costs around ₪350 to ₪500 in Israel. That gap explains itself: a shirt at ₪70 is a replica, and this is the simplest sign of them all."
                       ]
                 },
                 {
                       "h2": "What we sell",
                       "paragraphs": [
-                            "At JerseyLab we sell high-quality replicas, at ₪70 to ₪80.",
+                            "At JerseyLab we sell high-quality replicas, at ₪70 to ₪90.",
                             "What we do promise: good fabric, crests that stay put after a wash, and sizes that match the chart on the site. If you specifically want an official club product, an official store is the place to buy it."
                       ]
                 },
@@ -82,7 +82,7 @@ export const GUIDES = [
     title: 'איך לזהות חולצת כדורגל מקורית? המדריך המלא | JerseyLab',
     h1: 'איך לזהות חולצת כדורגל מקורית',
     description: 'איך מבדילים בין חולצת כדורגל מקורית לבין העתק: התווית, התפרים, הסמלים, הבד והמחיר. מדריך ברור, בלי טריקים.',
-    intro: 'כל אוהד ששוקל לקנות חולצה נתקל באותה שאלה: מה ההבדל בין החולצה שעולה ₪450 לזו שעולה ₪80, ואיך יודעים מה בדיוק קונים. הנה הסימנים שבאמת מבדילים.',
+    intro: 'כל אוהד ששוקל לקנות חולצה נתקל באותה שאלה: מה ההבדל בין החולצה שעולה ₪450 לזו שעולה ₪70, ואיך יודעים מה בדיוק קונים. הנה הסימנים שבאמת מבדילים.',
     sections: [
       {
         h2: 'התווית הפנימית',
@@ -102,12 +102,12 @@ export const GUIDES = [
       },
       {
         h2: 'המחיר',
-        paragraphs: ['חולצה מקורית של מועדון גדול עולה בישראל בסביבות ₪350 עד ₪500. זה ההפרש שמסביר את עצמו: חולצה במחיר של ₪80 היא העתק, וזה הסימן הכי פשוט מכולם.'],
+        paragraphs: ['חולצה מקורית של מועדון גדול עולה בישראל בסביבות ₪350 עד ₪500. זה ההפרש שמסביר את עצמו: חולצה במחיר של ₪70 היא העתק, וזה הסימן הכי פשוט מכולם.'],
       },
       {
         h2: 'מה אנחנו מוכרים',
         paragraphs: [
-          'ב-JerseyLab אנחנו מוכרים העתקים איכותיים, במחירים של ₪70 עד ₪80.',
+          'ב-JerseyLab אנחנו מוכרים העתקים איכותיים, במחירים של ₪70 עד ₪90.',
           'מה שאנחנו מבטיחים: בד איכותי, סמלים שנשארים במקומם אחרי כביסה, ומידות שתואמות לטבלה שבאתר. מי שמחפש דווקא מוצר רשמי של המועדון, המקום לקנות אותו הוא חנות רשמית.',
         ],
       },
@@ -166,7 +166,7 @@ export const GUIDES = [
                 {
                       "h2": "Price",
                       "paragraphs": [
-                            "Here both cost the same, and the player version is a ₪20 extra. In official stores the gap between the two is far larger."
+                            "Here both cost the same, and the player version is a ₪25 extra. In official stores the gap between the two is far larger."
                       ]
                 }
           ],
@@ -212,7 +212,7 @@ export const GUIDES = [
       },
       {
         h2: 'המחיר',
-        paragraphs: ['אצלנו החולצות עולות אותו דבר, וגרסת שחקן היא תוספת של ₪20. בחנויות רשמיות ההפרש בין הגרסאות גדול בהרבה.'],
+        paragraphs: ['אצלנו החולצות עולות אותו דבר, וגרסת שחקן היא תוספת של ₪25. בחנויות רשמיות ההפרש בין הגרסאות גדול בהרבה.'],
       },
     ],
     links: [
@@ -336,7 +336,7 @@ export const GUIDES = [
                       "list": [
                             "Their club's shirt for the current season. The safe choice.",
                             "A retro shirt from a season they remember. A 35-year-old United fan will take the 1999 shirt over this year's.",
-                            "A shirt with their name on the back. Name and number printing is ₪10 and turns a shirt into something kept.",
+                            "A shirt with their name on the back. Name and number printing is ₪20 and turns a shirt into something kept.",
                             "A national team shirt before a World Cup, for when you don't know which club they support.",
                             "A Mystery Box: you choose the style and size, the shirt is a surprise, and you can rule out teams in advance.",
                             "A shirt for a child with their own name on it. Children like their own name back there more than any player's.",
@@ -352,7 +352,7 @@ export const GUIDES = [
                 {
                       "h2": "What it costs",
                       "paragraphs": [
-                            "A shirt is ₪70 to ₪80, name and number printing ₪10, and delivery ₪25 or free over ₪250."
+                            "A shirt is ₪70 to ₪90, name and number printing ₪20, and delivery ₪25 or free over ₪250."
                       ]
                 }
           ],
@@ -381,7 +381,7 @@ export const GUIDES = [
         list: [
           'החולצה של הקבוצה שלו בעונה הנוכחית. הבחירה הבטוחה.',
           'חולצת רטרו של תקופה שהוא זוכר. אוהד מנצ\'סטר בן 35 יתרגש מחולצת 1999 יותר מאשר מהדגם החדש.',
-          'חולצה עם השם שלו על הגב. הדפסת שם ומספר עולה ₪10 והופכת חולצה רגילה למשהו שנשמר.',
+          'חולצה עם השם שלו על הגב. הדפסת שם ומספר עולה ₪20 והופכת חולצה רגילה למשהו שנשמר.',
           'חולצת נבחרת לקראת מונדיאל, כשאתם לא בטוחים באיזה מועדון הוא תומך.',
           'מיסטרי בוקס: אתם בוחרים סגנון ומידה, החולצה יוצאת בהפתעה, ואפשר לסמן מראש קבוצות שלא לשלוח.',
           'חולצה לילד עם השם שלו. ילדים אוהבים לראות את השם שלהם מאחור יותר מכל שחקן.',
@@ -394,7 +394,7 @@ export const GUIDES = [
       },
       {
         h2: 'כמה זה עולה',
-        paragraphs: ['חולצה עולה ₪70 עד ₪80, הדפסת שם ומספר ₪10, ומשלוח ₪25 או חינם מעל ₪250.'],
+        paragraphs: ['חולצה עולה ₪70 עד ₪90, הדפסת שם ומספר ₪20, ומשלוח ₪25 או חינם מעל ₪250.'],
       },
     ],
     links: [
@@ -575,7 +575,7 @@ export const GUIDES = [
         },
         {
           h2: 'What it costs',
-          paragraphs: ['A kids kit is ₪100 - shirt and shorts, with the name and number included. Made to order, arriving within about three weeks.'],
+          paragraphs: ['A kids kit is ₪115 - shirt and shorts, with the name and number included. Made to order, arriving within about three weeks.'],
         },
       ],
       links: [
@@ -606,7 +606,7 @@ export const GUIDES = [
       },
       {
         h2: 'כמה זה עולה',
-        paragraphs: ['סט ילדים עולה ₪100 - חולצה ומכנס, כולל שם ומספר. הזמנה מיוחדת שמגיעה תוך כשלושה שבועות.'],
+        paragraphs: ['סט ילדים עולה ₪115 - חולצה ומכנס, כולל שם ומספר. הזמנה מיוחדת שמגיעה תוך כשלושה שבועות.'],
       },
     ],
     links: [

@@ -78,7 +78,7 @@ export const BUSINESS = {
 
     // The delivery fee, e.g. '25 ₪'. Free delivery for everyone is a value
     // here too: 'ללא עלות'.
-    price: '20 ₪',
+    price: '25 ₪',
 
     // Order value above which delivery is free, e.g. '300 ₪'. null if there is
     // no such tier.
@@ -86,7 +86,7 @@ export const BUSINESS = {
   },
 
   // Dates shown on the legal pages so a reader can tell how current they are.
-  lastUpdated: '2026-09-12',
+  lastUpdated: '2026-12-18',
 };
 
 // True when a field is still a placeholder, so the pages can say so plainly

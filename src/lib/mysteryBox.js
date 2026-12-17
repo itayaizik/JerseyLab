@@ -18,7 +18,7 @@ export const BOX_TYPES = [
     id: 'retro',
     label: 'רטרו',
     labelEn: 'Retro',
-    price: 80,
+    price: 90,
     blurb: 'חולצה קלאסית מהארכיון. עונות ישנות ודגמים שכבר לא מייצרים.',
     blurbEn: 'A classic from the archive. Old seasons and designs no longer made.',
   },
@@ -34,7 +34,7 @@ export const BOX_TYPES = [
     id: 'kids',
     label: 'ילדים',
     labelEn: 'Kids',
-    price: 100,
+    price: 115,
     blurb: 'סט ילדים - חולצה ומכנס קצר, עם שם ומספר מאחורה. הכול במחיר אחד.',
     blurbEn: 'A kids kit - shirt and matching shorts, with a name and number on the back. One price for all of it.',
     kids: true,
@@ -49,8 +49,8 @@ export const isKidsType = (id) => BOX_TYPES.find(b => b.id === id)?.kids === tru
 // specifiable: the shirt is unknown when the order is placed, so we pick the
 // player that fits whatever comes out. Letting the customer type a name would
 // promise a pairing the product cannot guarantee.
-export const NAME_PRICE = 10;
-export const PATCHES_PRICE = 5;
+export const NAME_PRICE = 20;
+export const PATCHES_PRICE = 10;
 
 // From this many boxes in one order, the patches stop being charged for - on
 // every box in it, not only the ones past the fifth.

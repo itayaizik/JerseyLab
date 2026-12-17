@@ -27,7 +27,7 @@ export const newBox = (from) => ({
 export const typeOf = (box) => BOX_TYPES.find(b => b.id === box.type) || BOX_TYPES[0];
 // A kids box is sized by the child's height, an adult one by S/M/L.
 export const sizesFor = (box) => (isKidsType(box.type) ? KIDS_SIZES : SIZES);
-// A kids box is the catalogue's kids kit: one price, ₪100, with matching
+// A kids box is the catalogue's kids kit: one price, ₪115, with matching
 // shorts and a name and number on the back already in it, and no long sleeve -
 // the kit is not made in one. So for a kids box these three are not choices,
 // and the extras a grown-up ticks are shown as already included instead.

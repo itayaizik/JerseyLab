@@ -62,7 +62,7 @@ const STATIC_PAGES = [
     description: 'חולצות כדורגל לאספנים ולאוהדים: מועדונים, נבחרות, רטרו וגרסאות שחקן, עם הדפסת שם ומספר. משלוח לכל הארץ או איסוף מקריית אונו.',
     h1: 'חולצות כדורגל איכותיות, נדירות ובמחירים טובים',
     body: `<p>JerseyLab מוכר חולצות כדורגל - חולצות מועדון, נבחרות, רטרו וגרסאות שחקן, ואפשר להזמין גם חולצות שלא נמצאות בקטלוג.</p>` +
-      `<p>משלוח לכל הארץ ב-20 ₪, או איסוף עצמי מקריית אונו ללא עלות.</p>`,
+      `<p>משלוח לכל הארץ ב-25 ₪, או איסוף עצמי מקריית אונו ללא עלות.</p>`,
   },
   {
     path: '/catalog',
@@ -81,14 +81,14 @@ const STATIC_PAGES = [
     path: '/mystery-box',
     en: {
       title: "Mystery Box - JerseyLab",
-      description: "A surprise football shirt in the style and size you choose. Regular ₪70, retro ₪80, World Cup ₪70. Rule out teams and colours you don't want.",
+      description: "A surprise football shirt in the style and size you choose. Regular ₪70, retro ₪90, World Cup ₪70. Rule out teams and colours you don't want.",
       h1: "Mystery Box",
-      body: "<p>You choose the style and size, and the shirt is drawn at random. Regular ₪70, World Cup ₪70, retro ₪80. Name and number ₪10, all patches ₪5, long sleeves ₪20, matching shorts ₪40. You can rule out teams and colours in advance, and order a box each for a group of friends.</p>",
+      body: "<p>You choose the style and size, and the shirt is drawn at random. Regular ₪70, World Cup ₪70, retro ₪90. Name and number ₪20, all patches ₪10, long sleeves ₪20, matching shorts ₪40. You can rule out teams and colours in advance, and order a box each for a group of friends.</p>",
     },
     title: 'מיסטרי בוקס - JerseyLab',
-    description: 'מיסטרי בוקס של JerseyLab: חולצת כדורגל מפתיעה לפי סגנון ומידה שתבחר. רגיל ₪70, רטרו ₪80, מונדיאל ₪70. אפשר לסמן קבוצות וצבעים שלא תרצה לקבל.',
+    description: 'מיסטרי בוקס של JerseyLab: חולצת כדורגל מפתיעה לפי סגנון ומידה שתבחר. רגיל ₪70, רטרו ₪90, מונדיאל ₪70. אפשר לסמן קבוצות וצבעים שלא תרצה לקבל.',
     h1: 'מיסטרי בוקס',
-    body: `<p>אתה בוחר סגנון ומידה - החולצה יוצאת אקראית. רגיל ₪70, מונדיאל ₪70, רטרו ₪80. תוספת שם ומספר ₪10, כל הפאצ'ים ₪5, שרוול ארוך ₪20, מכנס קצר ₪40. אפשר לסמן קבוצות וצבעים שלא תרצה לקבל.</p>`,
+    body: `<p>אתה בוחר סגנון ומידה - החולצה יוצאת אקראית. רגיל ₪70, מונדיאל ₪70, רטרו ₪90. תוספת שם ומספר ₪20, כל הפאצ'ים ₪10, שרוול ארוך ₪20, מכנס קצר ₪40. אפשר לסמן קבוצות וצבעים שלא תרצה לקבל.</p>`,
   },
   {
     path: '/request-shirt',
