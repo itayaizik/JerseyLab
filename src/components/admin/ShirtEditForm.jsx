@@ -248,6 +248,18 @@ export default function ShirtEditForm({ draft, onChange, onImageSaved }) {
             <label key={f.key} className="flex items-center gap-2 text-sm text-chalk cursor-pointer"><input type="checkbox" checked={draft.form[f.key]} onChange={e => setForm(f.key, e.target.checked)} className="accent-turf" />{f.label}</label>
           ))}
         </div>
+        <div className="grid gap-3 sm:grid-cols-2 border-t border-brand-line pt-3">
+          <label className="text-sm text-chalk">מידות ילדים
+            <select value={draft.form.kids_option || 'auto'} onChange={e => setForm('kids_option', e.target.value)} className="rounded-xl mt-1 w-full bg-white border border-brand-line px-3 py-2 text-sm text-chalk focus:border-turf focus:outline-none">
+              <option value="auto">אוטומטי (לפי סוג החולצה)</option>
+              <option value="yes">יש מידות ילדים</option>
+              <option value="no">אין מידות ילדים</option>
+            </select>
+          </label>
+          <label className="text-sm text-chalk">תמונת סט ילדים (קישור, לא חובה)
+            <input value={draft.form.kids_image || ''} onChange={e => setForm('kids_image', e.target.value)} dir="ltr" placeholder="https://..." className="rounded-xl mt-1 w-full bg-white border border-brand-line px-3 py-2 text-sm text-chalk focus:border-turf focus:outline-none" />
+          </label>
+        </div>
       </div>
     </div>
   );

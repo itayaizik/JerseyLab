@@ -36,6 +36,9 @@ export const allowsShorts = (shirt) => !shirt?.is_retro && !isIsraeliLeagueShirt
 // ShippingBadge, which is a component: what may be ordered is a fact about the
 // shirt, and belongs with the other rules here.
 export const allowsKids = (shirt) => {
+  // The owner can say it outright for a given shirt (admin: kids_option).
+  if (shirt?.kids_option === 'no') return false;
+  if (shirt?.kids_option === 'yes') return true;
   if (shirt?.is_retro) return false;
   const stock = shirt?.local_stock_sizes;
   const inIsrael = stock && typeof stock === 'object' && Object.values(stock).some(q => Number(q) > 0);
