@@ -166,7 +166,8 @@ export default function ShirtEditForm({ draft, onChange, onImageSaved }) {
         </p>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
           {currentSizeOptions.map(size => {
-            const raw = draft.sizes[size];
+            const aliasKey = sizeAliases(size).find(k => k in draft.sizes);
+            const raw = aliasKey === undefined ? undefined : draft.sizes[aliasKey];
             const state = raw === undefined || raw === '' ? 'off' : Number(raw) === 0 ? 'out' : 'on';
             const btn = (label, value, active, activeClass) => (
               <button type="button" onClick={() => setSizes(size, value)}
