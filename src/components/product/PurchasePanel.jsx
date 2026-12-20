@@ -56,12 +56,14 @@ const LONG_SLEEVE_TEXT = t(LONG_SLEEVE_LABEL, 'Long sleeve');
 const SHORTS_TEXT = t(SHORTS_LABEL, 'Shorts');
 const PATCHES_TEXT = t(PATCHES_LABEL, 'Patches');
 
-export default function PurchasePanel({ shirt, siblings = [], attention = 0, onOpenSizeGuide, ctaRef }) {
+export default function PurchasePanel({ shirt, siblings = [], attention = 0, onOpenSizeGuide, onAudienceChange, ctaRef }) {
   const [audience, setAudience] = useState('men'); // 'men' | 'kids'
   const [size, setSize] = useState('');
   const [buyMode, setBuyMode] = useState(''); // '' | 'exact' | 'custom'
   const [stockItemId, setStockItemId] = useState('');
   const [shirtType, setShirtType] = useState('regular');
+  // The gallery above shows the kids set while "kids" is chosen.
+  useEffect(() => { onAudienceChange?.(audience); }, [audience]); // eslint-disable-line react-hooks/exhaustive-deps
   const [printing, setPrinting] = useState(false);
   const [customName, setCustomName] = useState('');
   const [customNumber, setCustomNumber] = useState('');

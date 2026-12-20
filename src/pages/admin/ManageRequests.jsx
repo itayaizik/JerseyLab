@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
-import { MessageCircle, Phone, Mail, ExternalLink, Package, Trash2, Copy, Check, Pencil, History, Image as ImageIcon, Star } from 'lucide-react';
+import { MessageCircle, Phone, Mail, ExternalLink, Trash2, Copy, Check, Pencil, History, Image as ImageIcon, Star } from 'lucide-react';
 import { base44 } from '@/api/base44Client';
 import { buildSupplierLine } from '@/lib/supplierText';
 import { formatDate, dateSortValue } from '@/lib/dates';
@@ -203,11 +203,6 @@ export default function ManageRequests() {
     }
   };
 
-  const handleMarkShirtSold = async (shirtId) => {
-    await base44.entities.Shirt.update(shirtId, { status: 'sold' });
-    setShirts(p => p.map(s => s.id === shirtId ? { ...s, status: 'sold' } : s));
-  };
-
   const handleSaved = async (groupKey, payload) => {
     setEditingKey(null);
     await loadRequests();
@@ -216,7 +211,7 @@ export default function ManageRequests() {
 
   const filtered = requests.filter(r => !statusFilter || r.status === statusFilter);
   const statusColors = { new: 'bg-turf text-pitch', contacted: 'bg-blue-500/20 text-blue-600', closed: 'bg-white text-varnish' };
-  const statusLabels = { new: 'חדש', contacted: 'נוצר קשר', closed: 'סגור' };
+  const statusLabels = { new: 'חדש', contacted: 'נוצר קשר', awaiting_payment: 'ממתין לתשלום', ordered: 'הוזמן מהספק', shipped: 'נשלח ללקוח', closed: 'סגור', cancelled: 'בוטל' };
 
   // Every item from one cart checkout shares an order_id - group them so a
   // 3-shirt order shows as one folder, not three disconnected requests.
@@ -248,8 +243,8 @@ export default function ManageRequests() {
         </div>
       )}
 
-      <div className="flex gap-3 mb-6">
-        {['', 'new', 'contacted', 'closed'].map(s => (
+      <div className="flex flex-wrap gap-3 mb-6">
+        {['', ...Object.keys(statusLabels)].map(s => (
           <button key={s} onClick={() => setStatusFilter(s)}
             className={`px-3 py-1.5 text-xs font-bold transition-colors ${statusFilter === s ? 'bg-turf text-pitch' : 'text-varnish hover:text-chalk'}`}>
             {s === '' ? 'הכל' : statusLabels[s]} {s && `(${requests.filter(r => r.status === s).length})`}
@@ -318,21 +313,6 @@ export default function ManageRequests() {
                               {copiedId === r.id ? 'הועתק!' : 'טקסט לספקית'}
                             </button>
                           </div>
-                          {reqShirt && reqShirt.status === 'available' && (
-                            <button
-                              onClick={() => handleMarkShirtSold(reqShirt.id)}
-                              className="text-xs text-amber-600 hover:text-amber-700 flex items-center gap-1 mt-1"
-                            >
-                              <Package className="w-3 h-3" />
-                              סמן "{reqShirt.name}" כנמכרה
-                            </button>
-                          )}
-                          {reqShirt && reqShirt.status === 'sold' && (
-                            <span className="text-xs text-varnish flex items-center gap-1 mt-1">
-                              <Package className="w-3 h-3" />
-                              <span className="line-through">{reqShirt.name}</span> - נמכרה ✓
-                            </span>
-                          )}
                           {r.message && <p className="rounded-xl text-xs text-varnish bg-white p-2 mt-1 whitespace-pre-line">{r.message}</p>}
                         </div>
                       );
@@ -394,9 +374,7 @@ export default function ManageRequests() {
                 <div className="flex flex-col gap-2 items-end">
                   <select value={first.status} onChange={e => handleStatusChange(items, e.target.value)}
                     className="rounded-xl bg-white border border-brand-line px-3 py-2 text-xs text-chalk focus:outline-none">
-                    <option value="new">חדש</option>
-                    <option value="contacted">נוצר קשר</option>
-                    <option value="closed">סגור</option>
+                    {Object.entries(statusLabels).map(([v, l]) => <option key={v} value={v}>{l}</option>)}
                   </select>
 
                   <button

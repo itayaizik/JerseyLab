@@ -12,7 +12,7 @@ export default function ProductGallery({ shirt, images, overlay }) {
   const [zoomed, setZoomed] = useState(false);
   const [origin, setOrigin] = useState('50% 50%');
 
-  useEffect(() => { setSelected(0); setZoomed(false); }, [shirt?.id]);
+  useEffect(() => { setSelected(0); setZoomed(false); }, [shirt?.id, images[0]]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const current = images[selected] || images[0];
 

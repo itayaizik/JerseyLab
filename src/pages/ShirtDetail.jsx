@@ -249,9 +249,11 @@ export default function ShirtDetail() {
     } catch { /* clipboard unavailable */ }
   };
 
+  // Choosing "kids" swaps the first photo for the kids set, when there is one.
+  const [audience, setAudience] = useState('men');
   const allImages = useMemo(() =>
-    shirt ? [shirt.main_image, ...(shirt.extra_images || [])].filter(Boolean) : [],
-    [shirt]
+    shirt ? [audience === 'kids' && shirt.kids_image ? shirt.kids_image : shirt.main_image, ...(shirt.extra_images || [])].filter(Boolean) : [],
+    [shirt, audience]
   );
 
   // The same Product node the build writes into the served HTML, from the same
@@ -397,6 +399,7 @@ export default function ShirtDetail() {
               siblings={siblings}
               attention={attention}
               ctaRef={ctaRef}
+              onAudienceChange={setAudience}
               onOpenSizeGuide={(tab) => setSizeGuide({ open: true, tab: tab || (shirt.gender_category === 'kids' ? 'kids' : 'fan') })}
             />
 

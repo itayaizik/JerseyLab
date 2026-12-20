@@ -1,3 +1,4 @@
+import { sizeQty, sizeAliases, normalizeSize } from '@/lib/sizes';
 import React, { useState, useEffect, useRef } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { Upload, Loader2, Plus, ArrowRight, Eye } from 'lucide-react';
@@ -9,7 +10,7 @@ import { stockItems, stockPayload } from '@/lib/localStock';
 import { uploadErrorMessage } from '@/lib/supabaseStorage';
 import { FALLBACK as IMAGE_FALLBACK } from '@/components/ui/ProductImage';
 
-const sizeOptions = ['S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'];
+const sizeOptions = ['S', 'M', 'L', 'XL', '2XL', '3XL', '4XL'];
 // Canonical spellings - see lib/sizes. Reads tolerate the legacy 'XXL' key,
 // writes always land on '2XL', so stock can no longer be filed under a spelling
 // the storefront then fails to find.
@@ -96,7 +97,7 @@ export default function EditShirt() {
   };
 
   const handleChange = (field, value) => setForm(p => ({ ...p, [field]: value }));
-  const handleSizeChange = (size, qty) => setSizes(p => ({ ...p, [size]: Math.max(0, parseInt(qty) || 0) }));
+  const handleSizeChange = (size, qty) => setSizes(p => { const n = { ...p }; for (const k of sizeAliases(size)) delete n[k]; n[normalizeSize(size)] = Math.max(0, parseInt(qty) || 0); return n; });
 
   // A photo is written to the shirt as soon as it is uploaded, so a crash
   // before "שמור שינויים" does not leave it in storage attached to nothing.
@@ -248,7 +249,7 @@ export default function EditShirt() {
             {currentSizeOptions.map(size => (
               <div key={size} className="flex items-center gap-2">
                 <span className="text-sm text-chalk font-mono w-12">{size}</span>
-                <input type="number" min="0" value={sizes[size] || ''} onChange={e => handleSizeChange(size, e.target.value)} dir="ltr" placeholder="0" className="rounded-xl w-full bg-white border border-brand-line px-2 py-1.5 text-sm text-chalk focus:border-turf focus:outline-none" />
+                <input type="number" min="0" value={sizeQty(sizes, size) || ''} onChange={e => handleSizeChange(size, e.target.value)} dir="ltr" placeholder="0" className="rounded-xl w-full bg-white border border-brand-line px-2 py-1.5 text-sm text-chalk focus:border-turf focus:outline-none" />
               </div>
             ))}
           </div>

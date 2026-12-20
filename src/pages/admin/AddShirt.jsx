@@ -1,3 +1,4 @@
+import { sizeQty, sizeAliases, normalizeSize } from '@/lib/sizes';
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { Upload, Loader2, Plus } from 'lucide-react';
@@ -8,7 +9,7 @@ import { stockPayload } from '@/lib/localStock';
 import { FALLBACK as IMAGE_FALLBACK } from '@/components/ui/ProductImage';
 
 // No XS: the shop does not sell it.
-const sizeOptions = ['S', 'M', 'L', 'XL', 'XXL', '3XL', '4XL'];
+const sizeOptions = ['S', 'M', 'L', 'XL', '2XL', '3XL', '4XL'];
 // Canonical spellings - see lib/sizes. Reads tolerate the legacy 'XXL' key,
 // writes always land on '2XL', so stock can no longer be filed under a spelling
 // the storefront then fails to find.
@@ -44,7 +45,7 @@ export default function AddShirt() {
   };
 
   const handleSizeChange = (size, qty) => {
-    setSizes(p => ({ ...p, [size]: Math.max(0, parseInt(qty) || 0) }));
+    setSizes(p => { const n = { ...p }; for (const k of sizeAliases(size)) delete n[k]; n[normalizeSize(size)] = Math.max(0, parseInt(qty) || 0); return n; });
   };
 
 
@@ -229,7 +230,7 @@ export default function AddShirt() {
             {currentSizeOptions.map(size => (
               <div key={size} className="flex items-center gap-2">
                 <span className="text-sm text-chalk font-mono w-12">{size}</span>
-                <input type="number" min="0" value={sizes[size] || ''} onChange={e => handleSizeChange(size, e.target.value)} dir="ltr"
+                <input type="number" min="0" value={sizeQty(sizes, size) || ''} onChange={e => handleSizeChange(size, e.target.value)} dir="ltr"
                   placeholder="0" className="rounded-xl w-full bg-white border border-brand-line px-2 py-1.5 text-sm text-chalk focus:border-turf focus:outline-none" />
               </div>
             ))}
