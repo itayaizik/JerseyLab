@@ -72,9 +72,9 @@ export function shirtBasePrice(shirt) {
   const price = Number(shirt.sale_price) || Number(shirt.price) || 0;
   const floor = shirt.is_retro ? 90 : (shirt.is_new || shirt.condition === 'new') ? 70 : 0;
   // A shirt listed under a player comes with his name and number on the back.
-  // That is the whole reason it is listed separately from the plain shirt, so
-  // the printing is in the price rather than an extra to remember.
-  return Math.max(price, floor) + (hasPlayerPrint(shirt) ? EXTRA_PRICES.name : 0);
+  // The stored price is the whole price: the printing is already in it, so
+  // nothing is added on top.
+  return Math.max(price, floor);
 }
 
 // Shirts filed under a player - the legionnaires - rather than a club's plain
