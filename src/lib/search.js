@@ -70,7 +70,6 @@ const ALIAS_GROUPS = {
   'פריז סן זרמן': ['פסז', 'פריז', 'פאריז', 'psg', 'paris', 'paris saint germain'],
   'יובנטוס': ['יובה', 'juve', 'juventus', 'bianconeri', 'הגברת הזקנה'],
   'באיירן מינכן': ['באיירן', 'ביירן', 'בייארן', 'bayern', 'bayern munich', 'fc bayern', 'fcb munich'],
-  'דורטמונד': ['dortmund', 'bvb', 'בורוסיה דורטמונד', 'בורוסיה', 'borussia dortmund'],
   'אינטר': ['inter', 'internazionale', 'inter milan', 'נראזורי', 'nerazzurri'],
   'אינטר מיאמי': ['מיאמי', 'inter miami', 'miami'],
   'מילאן': ['milan', 'ac milan', 'acm', 'רוסונרי', 'rossoneri'],

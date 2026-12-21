@@ -77,7 +77,6 @@ const CLUB_GROUPS = [
       club('פריז סן ז׳רמן', { slug: 'psg' }),
       club('אינטר מיאמי', { slug: 'inter-miami' }),
       club('באיירן מינכן', { slug: 'bayern-munich' }),
-      club('דורטמונד'),
       club('אייאקס'),
       club('בוקה ג׳וניורס', { query: 'בוקה גוניורס' }),
       club('בנפיקה'),

@@ -2,6 +2,14 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/(en/)?collections/dortmund/?",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/(en/)?shirt/(.*)-(098cbd90|2d2cd495|e422a951|ea8f61fd|436c8afc|f7ab075c|9c438273|70b1b958)/?",
+      "destination": "/__removed"
+    },
+    {
       "source": "/(.*)",
       "destination": "/"
     }

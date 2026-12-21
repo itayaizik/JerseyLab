@@ -655,22 +655,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/collections/manchester-united" />
   </url>
   <url>
-    <loc>https://www.jerseylab.co/collections/dortmund</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/collections/dortmund" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/collections/dortmund" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/collections/dortmund" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/collections/dortmund</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/collections/dortmund" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/collections/dortmund" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/collections/dortmund" />
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/collections/liverpool</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -2449,24 +2433,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-מילאן-רטרו-2006-07-10eb76a9" />
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2012-13-f7ab075c" />
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-טוטנהאם-בית-רטרו-2018-19-a439abe1</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -2809,24 +2775,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-באיירן-מינכן-חוץ-2026-27-0aca7a80" />
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90</loc>
-    <lastmod>2026-09-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90</loc>
-    <lastmod>2026-09-18</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2025-26-098cbd90" />
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-צלסי-בית-רטרו-2004-05-f04b03a5</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -3005,24 +2953,6 @@
     <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-קריסטל-פאלאס-בית-2026-27-חלאילי-e6e381c4" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-קריסטל-פאלאס-בית-2026-27-חלאילי-e6e381c4" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-קריסטל-פאלאס-בית-2026-27-חלאילי-e6e381c4" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2026-27-e422a951</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2026-27-e422a951" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-2026-27-e422a951" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2026-27-e422a951" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-2026-27-e422a951</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2026-27-e422a951" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-2026-27-e422a951" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2026-27-e422a951" />
   </url>
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-סנט-פאולי-חוץ-2026-27-61dc9947</loc>
@@ -3907,24 +3837,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-ברצלונה-בית-2025-26-e766205b" />
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-רטרו-2022-23-9c438273" />
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-צלסי-בית-רטרו-2011-12-5ad46ada</loc>
     <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
@@ -4661,24 +4573,6 @@
     <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-אינטר-בית-2025-26-d35afc8c" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-אינטר-בית-2025-26-d35afc8c" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-אינטר-בית-2025-26-d35afc8c" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-רטרו-1996-97-70b1b958" />
   </url>
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-מילאן-בית-2024-25-6e975ba8</loc>
@@ -6139,24 +6033,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-הפועל-תל-אביב-שלישית-2025-26-80e91530" />
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-בית-2025-26-2d2cd495" />
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-מנצסטר-סיטי-בית-רטרו-2022-23-578f9b14</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -6499,24 +6375,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-רומא-בית-רטרו-2000-01-9dafaf43" />
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-חוץ-2026-27-ea8f61fd" />
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-נבחרת-פורטוגל-חוץ-2026-e1b5d3c6</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -6533,24 +6391,6 @@
     <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-נבחרת-פורטוגל-חוץ-2026-e1b5d3c6" />
     <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-נבחרת-פורטוגל-חוץ-2026-e1b5d3c6" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-נבחרת-פורטוגל-חוץ-2026-e1b5d3c6" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc" />
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="he-IL" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://www.jerseylab.co/en/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.jerseylab.co/shirt/חולצת-דורטמונד-שלישית-2026-27-436c8afc" />
   </url>
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-ריאל-מדריד-בית-רטרו-2002-03-36ebf539</loc>

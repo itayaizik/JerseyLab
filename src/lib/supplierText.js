@@ -26,7 +26,6 @@ const TEAM_NAMES_EN = {
   'ברזיל': 'Brazil',
   'ברצלונה': 'Barcelona',
   'גרמניה': 'Germany',
-  'דורטמונד': 'Borussia Dortmund',
   'דרום קוריאה': 'South Korea',
   'הולנד': 'Netherlands',
   'הכוכב האדום בלגרד': 'Red Star Belgrade',

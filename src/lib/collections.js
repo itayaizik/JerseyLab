@@ -418,22 +418,6 @@ export const COLLECTIONS = [
     match: byClub('מנצסטר יונייטד'),
   },
   {
-    slug: 'dortmund',
-    name: "דורטמונד",
-    title: "חולצות דורטמונד | JerseyLab",
-    h1: "חולצות בורוסיה דורטמונד",
-    description: "חולצות דורטמונד - בית, חוץ ורטרו. הצהוב-שחור של הקיר הצהוב, מהעונות האחרונות ומדגמים קלאסיים.",
-    intro: "הצהוב-שחור של הקיר הצהוב. חולצות מהעונות האחרונות לצד דגמי רטרו מהשנים הגדולות של הווסטפאלן.",
-    en: {
-      name: "Borussia Dortmund",
-      title: "Borussia Dortmund Shirts | JerseyLab",
-      h1: "Borussia Dortmund Shirts",
-      description: "Borussia Dortmund shirts - home, away and retro. The yellow and black of the Yellow Wall, from recent seasons and classic designs.",
-      intro: "The yellow and black of the Yellow Wall. Shirts from recent seasons alongside retro designs from the great Westfalenstadion years.",
-    },
-    match: byClub('דורטמונד'),
-  },
-  {
     slug: 'liverpool',
     name: "ליברפול",
     title: "חולצות ליברפול | JerseyLab",

@@ -28,7 +28,6 @@ const TERMS = {
   'יובנטוס': 'Juventus',
   'ארסנל': 'Arsenal',
   'מנצסטר יונייטד': 'Manchester United',
-  'דורטמונד': 'Borussia Dortmund',
   'מנצסטר סיטי': 'Manchester City',
   'הפועל תל אביב': 'Hapoel Tel Aviv',
   'ליברפול': 'Liverpool',
