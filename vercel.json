@@ -2,11 +2,75 @@
   "cleanUrls": true,
   "rewrites": [
     {
-      "source": "/(en/)?collections/dortmund/?",
+      "source": "/collections/dortmund",
       "destination": "/__removed"
     },
     {
-      "source": "/(en/)?shirt/(.*)-(098cbd90|2d2cd495|e422a951|ea8f61fd|436c8afc|f7ab075c|9c438273|70b1b958)/?",
+      "source": "/en/collections/dortmund",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-098cbd90)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-098cbd90)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-2d2cd495)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-2d2cd495)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-e422a951)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-e422a951)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-ea8f61fd)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-ea8f61fd)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-436c8afc)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-436c8afc)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-f7ab075c)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-f7ab075c)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-9c438273)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-9c438273)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-70b1b958)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/shirt/:slug(.+-70b1b958)",
       "destination": "/__removed"
     },
     {
