@@ -4,7 +4,7 @@ import { t } from '@/lib/i18n';
 
 const items = [
   { icon: ShieldCheck, label: t('נבדקת לפני שליחה', 'Checked before shipping') },
-  { icon: BadgeCheck, label: t('איכות 1:1', '1:1 quality') },
+  { icon: BadgeCheck, label: t('איכות גבוהה', 'High quality') },
   { icon: MessageCircle, label: t('מענה מהיר בוואטסאפ', 'Fast replies on WhatsApp') },
 ];
 

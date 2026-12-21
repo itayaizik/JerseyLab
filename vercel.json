@@ -2,6 +2,14 @@
   "cleanUrls": true,
   "rewrites": [
     {
+      "source": "/guides/original-vs-replica",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/en/guides/original-vs-replica",
+      "destination": "/__removed"
+    },
+    {
       "source": "/collections/dortmund",
       "destination": "/__removed"
     },

@@ -68,8 +68,8 @@ export const FAQ_EN = [
   },
   {
     id: 'en-authentic',
-    question: 'Are the shirts authentic?',
-    answer: 'No, and we say so plainly: we sell high-quality replicas. An official shirt from a big club costs around 350 to 500 ₪ in Israel; ours cost 70 to 90 ₪. What we do promise: good fabric, crests that stay put after a wash, and sizes that match the chart on the site.',
+    question: 'Are these official club shirts?',
+    answer: 'No. JerseyLab is an independent shop and is not connected to the clubs. The shirts are not official club products. What we do promise: good fabric, crests that stay put after a wash, and sizes that match the chart on the site.',
   },
   {
     id: 'en-mystery',

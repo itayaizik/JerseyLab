@@ -14,8 +14,8 @@ export default function Guides() {
       <Seo
         title={t('מדריכים - JerseyLab', 'Guides - JerseyLab')}
         description={t(
-          'מדריכים על חולצות כדורגל: איך לזהות חולצה מקורית, ההבדל בין גרסת אוהד לגרסת שחקן, חולצות הרטרו המפורסמות, ומה קונים לאוהד.',
-          'Guides to football shirts: how to tell an original from a replica, fan version against player version, the famous retro shirts, and what to buy a fan.',
+          'מדריכים על חולצות כדורגל: ההבדל בין גרסת אוהד לגרסת שחקן, חולצות הרטרו המפורסמות, ומה קונים לאוהד.',
+          'Guides to football shirts: fan version against player version, the famous retro shirts, and what to buy a fan.',
         )}
         canonicalPath="/guides"
       />
@@ -23,8 +23,8 @@ export default function Guides() {
       <CollectionHero
         breadcrumb={<Breadcrumb trail={[{ label: t('מדריכים', 'Guides') }]} />}
         title={t('מדריכים', 'Guides')}
-        description={t('כל מה ששווה לדעת לפני שקונים חולצה: מקורי מול העתק, גזרות, מידות ורעיונות למתנה.',
-          'Everything worth knowing before buying a shirt: original against replica, cuts, sizes and gift ideas.')}
+        description={t('כל מה ששווה לדעת לפני שקונים חולצה: גזרות, מידות ורעיונות למתנה.',
+          'Everything worth knowing before buying a shirt: cuts, sizes and gift ideas.')}
       />
 
       <div className="shop-container">

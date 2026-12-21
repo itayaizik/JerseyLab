@@ -567,7 +567,7 @@ const guideIndex = {
 const guideIndexEn = {
   path: '/guides',
   title: 'Guides - JerseyLab',
-  description: 'Guides to football shirts: how to tell an original from a replica, fan version against player version, the famous retro shirts, and what to buy a fan.',
+  description: 'Guides to football shirts: fan version against player version, the famous retro shirts, and what to buy a fan.',
   h1: 'Guides',
 };
 
