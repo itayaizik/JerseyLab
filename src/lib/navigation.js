@@ -43,7 +43,6 @@ const CLUB_GROUPS = [
       club('צ׳לסי', { slug: 'chelsea' }),
       club('טוטנהאם'),
       club('ארסנל'),
-      club('ליברפול'),
       club('מנצ׳סטר יונייטד', { query: 'מנצסטר יונייטד' }),
       club('מנצ׳סטר סיטי', { query: 'מנצסטר סיטי' }),
       club('ניוקאסל'),
@@ -72,12 +71,10 @@ const CLUB_GROUPS = [
     ],
   },
   {
-    label: term('עוד מהעולם'), href: '/catalog', image: 'collection:psg',
+    label: term('עוד מהעולם'), href: '/catalog', image: 'collection:bayern-munich',
     links: [
-      club('פריז סן ז׳רמן', { slug: 'psg' }),
       club('אינטר מיאמי', { slug: 'inter-miami' }),
       club('באיירן מינכן', { slug: 'bayern-munich' }),
-      club('אייאקס'),
       club('בוקה ג׳וניורס', { query: 'בוקה גוניורס' }),
       club('בנפיקה'),
       club('פורטו'),

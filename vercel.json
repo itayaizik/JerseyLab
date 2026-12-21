@@ -14,6 +14,118 @@
   ],
   "rewrites": [
     {
+      "source": "/collections/psg",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/collections/liverpool",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-bd632cae)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-74507c85)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-44a89683)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-41f4f11f)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-96707f07)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-d8deb347)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-94dea243)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-a86bb476)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-7e804fad)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-8bed0347)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-1a6db922)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-46d017c0)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-7c6f2f93)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-d4836a30)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-99f51702)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-47de6feb)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-1426dd09)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-f32b9a58)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-97a41b7b)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-d926073e)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-9bf0844e)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-19b30fc5)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-dbf958d8)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-7d9e2892)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-3909305f)",
+      "destination": "/__removed"
+    },
+    {
+      "source": "/shirt/:slug(.+-91b82436)",
+      "destination": "/__removed"
+    },
+    {
       "source": "/guides/original-vs-replica",
       "destination": "/__removed"
     },

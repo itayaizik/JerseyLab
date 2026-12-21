@@ -5,14 +5,12 @@ import { base44 } from '@/api/base44Client';
 import { getPopularClubs } from "@/api/popularClubs";
 
 const DEFAULT_CLUBS = [
-  { name: 'ליברפול', logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/c/cd/Liverpool_FC.svg/200px-Liverpool_FC.svg.png', href: '/catalog?q=liverpool', sort_order: 0, active: true },
   { name: 'ארסנל', logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/5/53/Arsenal_FC.svg/200px-Arsenal_FC.svg.png', href: '/catalog?q=arsenal', sort_order: 1, active: true },
   { name: "מנצ'סטר סיטי", logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/e/eb/Manchester_City_FC_badge.svg/200px-Manchester_City_FC_badge.svg.png', href: '/catalog?q=manchester+city', sort_order: 2, active: true },
   { name: "מנצ'סטר יונייטד", logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/7/7a/Manchester_United_FC_crest.svg/200px-Manchester_United_FC_crest.svg.png', href: '/catalog?q=manchester+united', sort_order: 3, active: true },
   { name: 'ברצלונה', logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/4/47/FC_Barcelona_%28crest%29.svg/200px-FC_Barcelona_%28crest%29.svg.png', href: '/catalog?q=barcelona', sort_order: 4, active: true },
   { name: 'ריאל מדריד', logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/e/eb/Real_Madrid_CF.svg/200px-Real_Madrid_CF.svg.png', href: '/catalog?q=real+madrid', sort_order: 5, active: true },
   { name: 'יובנטוס', logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/b/bc/Juventus_FC_2017_icon_%28black%29.svg/200px-Juventus_FC_2017_icon_%28black%29.svg.png', href: '/catalog?q=juventus', sort_order: 6, active: true },
-  { name: "פריז סן-ז'רמן", logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/a/a7/Paris_Saint-Germain_F.C..svg/200px-Paris_Saint-Germain_F.C..svg.png', href: '/catalog?q=psg', sort_order: 7, active: true },
   { name: 'בייארן', logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/1/1b/FC_Bayern_M%C3%BCnchen_logo_%282002%E2%80%932017%29.svg/200px-FC_Bayern_M%C3%BCnchen_logo_%282002%E2%80%932017%29.svg.png', href: '/catalog?q=bayern', sort_order: 8, active: true },
   { name: "צ'לסי", logo_url: 'https://upload.wikimedia.org/wikipedia/he/thumb/c/cc/Chelsea_FC.svg/200px-Chelsea_FC.svg.png', href: '/catalog?q=chelsea', sort_order: 9, active: true },
 ];

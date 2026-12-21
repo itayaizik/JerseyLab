@@ -156,11 +156,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/collections/psg</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/collections/inter-miami</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -217,11 +212,6 @@
   </url>
   <url>
     <loc>https://www.jerseylab.co/collections/manchester-united</loc>
-    <changefreq>weekly</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/collections/liverpool</loc>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -330,12 +320,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-חוץ-2025-26-d926073e</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-נבחרת-איטליה-בית-רטרו-2012-5b0d88a7</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -361,12 +345,6 @@
   </url>
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-יובנטוס-בית-2026-27-e67c0d39</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-חוץ-2026-27-9bf0844e</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -630,12 +608,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-אייאקס-חוץ-2026-27-גלוך-41f4f11f</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-רומא-בית-2025-26-fa68d191</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -648,12 +620,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-בית-רטרו-2004-05-a86bb476</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-צלסי-שלישית-2025-26-40d8260e</loc>
     <lastmod>2026-09-16</lastmod>
     <changefreq>weekly</changefreq>
@@ -662,12 +628,6 @@
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-ברצלונה-שלישית-2026-27-גורן-c26c49d0</loc>
     <lastmod>2026-12-20</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-חוץ-2026-27-7c6f2f93</loc>
-    <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -726,12 +686,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-שלישית-2025-26-3909305f</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-הפועל-תל-אביב-חוץ-2025-26-b9f67b52</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -758,12 +712,6 @@
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-נבחרת-קרואטיה-חוץ-2026-eea2c25b</loc>
     <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-אייאקס-בית-2026-27-bd632cae</loc>
-    <lastmod>2026-09-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -918,12 +866,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-אייאקס-שלישית-2026-27-גלוך-d8deb347</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-נבחרת-קרואטיה-בית-2026-a6326573</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -962,12 +904,6 @@
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-נבחרת-אורוגוואי-חוץ-2026-99c20f23</loc>
     <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-בית-2026-27-99f51702</loc>
-    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1044,12 +980,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-בית-2026-27-94dea243</loc>
-    <lastmod>2026-11-04</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-הפועל-באר-שבע-בית-2025-26-d707f44f</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -1122,12 +1052,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-בית-2025-26-d4836a30</loc>
-    <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-פורטו-בית-רטרו-2003-04-c264175c</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1170,20 +1094,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-בית-רטרו-2022-23-97a41b7b</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-סנט-פאולי-בית-2026-27-77763634</loc>
     <lastmod>2026-11-22</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-אייאקס-בית-רטרו-1994-95-44a89683</loc>
-    <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1446,12 +1358,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-רטרו-1995-96-7d9e2892</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-יובנטוס-רטרו-1997-98-97914295</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
@@ -1584,12 +1490,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-בית-רטרו-2017-18-1426dd09</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-נבחרת-ברזיל-חוץ-רטרו-מונדיאל-1998-723f9a36</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1608,26 +1508,8 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-אייאקס-בית-2026-27-גלוך-74507c85</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-בית-רטרו-2009-10-בניון-8bed0347</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-ארסנל-בית-רטרו-2016-17-f18be941</loc>
     <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-בית-רטרו-2019-20-46d017c0</loc>
-    <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1640,12 +1522,6 @@
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-לסטר-סיטי-בית-רטרו-2015-16-0eaa1cd3</loc>
     <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-בית-רטרו-2018-19-1a6db922</loc>
-    <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1716,12 +1592,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-ליברפול-בית-רטרו-2005-06-7e804fad</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-טוטנהאם-בית-רטרו-2018-19-a439abe1</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1729,12 +1599,6 @@
   </url>
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-ברצלונה-בית-רטרו-2020-21-f08c2230</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-בית-רטרו-2018-19-f32b9a58</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1836,12 +1700,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-רביעית-רטרו-2018-19-dbf958d8</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-ריאל-מדריד-בית-רטרו-2011-12-9f81fc68</loc>
     <lastmod>2026-09-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1885,12 +1743,6 @@
   </url>
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-צלסי-בית-רטרו-2014-15-22d3ea16</loc>
-    <lastmod>2026-09-14</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-חוץ-רטרו-2021-22-19b30fc5</loc>
     <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2004,12 +1856,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-שלישית-רטרו-2018-19-91b82436</loc>
-    <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-מכבי-חיפה-בית-2026-27-6c59eb2e</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>weekly</changefreq>
@@ -2036,12 +1882,6 @@
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-ספורטינג-ליסבון-בית-רטרו-2002-03-121590fa</loc>
     <lastmod>2026-09-30</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-פריז-סן-זרמן-בית-רטרו-2000-01-47de6feb</loc>
-    <lastmod>2026-09-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2204,12 +2044,6 @@
   <url>
     <loc>https://www.jerseylab.co/shirt/חולצת-באיירן-מינכן-חוץ-2025-26-7b330ad6</loc>
     <lastmod>2026-09-16</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://www.jerseylab.co/shirt/חולצת-אייאקס-חוץ-רטרו-2018-19-96707f07</loc>
-    <lastmod>2026-09-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
