@@ -321,9 +321,9 @@ const HOW_IT_WORKS_FAQ = {
 // address and the English one under /en. Pages without it - the legal ones,
 // which are binding in Hebrew - stay Hebrew only.
 for (const page of STATIC_PAGES) {
-  for (const lang of page.en ? ['he', 'en'] : ['he']) {
+  for (const lang of ['he']) {
   const copy = lang === 'en' ? { ...page, ...page.en } : page;
-  let html = buildHead(TEMPLATE, { ...copy, path: page.path, lang, alternate: !!page.en, preloadHero: page.path === '/' });
+  let html = buildHead(TEMPLATE, { ...copy, path: page.path, lang, alternate: false, preloadHero: page.path === '/' });
 
   const graph = [
     organisation,
@@ -384,7 +384,7 @@ for (const shirt of shirts) {
   // The English page only exists where the shirt has an English name; a
   // shirt whose club is not in the translation list would otherwise be a
   // Hebrew page at an English address.
-  for (const lang of shirtNameEn(shirt) ? ['he', 'en'] : ['he']) {
+  for (const lang of ['he']) {
   const en = lang === 'en';
   const url = SITE_ORIGIN + (en ? enPath(path) : path);
   const name = en ? shirtNameEn(shirt) : shirt.name;
@@ -450,7 +450,7 @@ for (const source of COLLECTIONS) {
   const path = `/collections/${source.slug}`;
   const items = collectionShirts(source, shirts);
 
-  for (const lang of source.en ? ['he', 'en'] : ['he']) {
+  for (const lang of ['he']) {
   const en = lang === 'en';
   const collection = en ? { ...source, ...source.en } : source;
   const url = SITE_ORIGIN + (en ? enPath(path) : path);
@@ -458,7 +458,7 @@ for (const source of COLLECTIONS) {
   let html = buildHead(TEMPLATE, {
     path,
     lang,
-    alternate: !!source.en,
+    alternate: false,
     title: collection.title,
     description: collection.description,
     image: items.find(s => s.main_image)?.main_image,
@@ -571,7 +571,7 @@ const guideIndexEn = {
   h1: 'Guides',
 };
 
-for (const lang of ['he', 'en']) {
+for (const lang of ['he']) {
   const en = lang === 'en';
   const index = en ? guideIndexEn : guideIndex;
   let html = buildHead(TEMPLATE, { ...index, lang });
@@ -598,7 +598,7 @@ for (const lang of ['he', 'en']) {
 
 for (const source of GUIDES) {
   const path = `/guides/${source.slug}`;
-  for (const lang of ['he', 'en']) {
+  for (const lang of ['he']) {
   const en = lang === 'en';
   const guide = en ? { ...source, ...source.en } : source;
   const url = SITE_ORIGIN + (en ? enPath(path) : path);

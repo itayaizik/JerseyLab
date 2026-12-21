@@ -25,7 +25,7 @@
     },
     {
       "name": "Sitemap",
-      "description": "Every page on the site, in Hebrew and English.",
+      "description": "Every page on the site, in Hebrew.",
       "url": "https://www.jerseylab.co/sitemap.xml",
       "type": "application/xml"
     },

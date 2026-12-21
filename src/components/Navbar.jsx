@@ -2,9 +2,9 @@ import React, { useState, useEffect, useRef, useId } from 'react';
 import LiquidButton from '@/components/shop/LiquidButton';
 import { shirtPath } from '@/lib/shirtSlug';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
-import { Menu, Search, Heart, User, ShoppingBag, ChevronDown, ChevronLeft, LogOut, X, ArrowLeft, FileText, Shield, Moon, Sun, Languages } from 'lucide-react';
+import { Menu, Search, Heart, User, ShoppingBag, ChevronDown, ChevronLeft, LogOut, X, ArrowLeft, FileText, Shield, Moon, Sun } from 'lucide-react';
 import { getTheme, setTheme } from '@/lib/theme';
-import { t, isEn, setLang } from '@/lib/i18n';
+import { t } from '@/lib/i18n';
 import { term, shirtName } from '@/lib/english';
 import { base44 } from '@/api/base44Client';
 import CartDrawer from '@/components/cart/CartDrawer';
@@ -311,18 +311,6 @@ function ThemeButton({ className = '', iconClass }) {
   );
 }
 
-// Named in the language it switches to, so someone who cannot read the page
-// can still find their own.
-function LanguageButton({ className = '' }) {
-  return (
-    <button type="button" onClick={() => setLang(isEn ? 'he' : 'en')}
-      lang={isEn ? 'he' : 'en'} aria-label={isEn ? 'עברית' : 'English'} title={isEn ? 'עברית' : 'English'}
-      className={`shop-icon-btn text-[13px] font-bold tracking-wide ${className}`}>
-      {isEn ? 'עב' : 'EN'}
-    </button>
-  );
-}
-
 function MobilePrefs() {
   const [dark, toggle] = useDarkMode();
   const row = 'flex min-h-[3.25rem] w-full items-center justify-between rounded-2xl bg-brand-mist px-4 text-[15px] text-brand-navy';
@@ -336,13 +324,6 @@ function MobilePrefs() {
         <span aria-hidden="true" className={`relative h-6 w-11 rounded-full transition-colors ${dark ? 'bg-brand-orange' : 'bg-brand-navy/20'}`}>
           <span className={`absolute top-0.5 h-5 w-5 rounded-full bg-white shadow transition-[inset-inline-start] ${dark ? 'start-[1.375rem]' : 'start-0.5'}`} />
         </span>
-      </button>
-      <button type="button" onClick={() => setLang(isEn ? 'he' : 'en')} lang={isEn ? 'he' : 'en'} className={row}>
-        <span className="flex items-center gap-2.5">
-          <Languages className="h-4 w-4 text-brand-navy/60" aria-hidden="true" />
-          {isEn ? 'עברית' : 'English'}
-        </span>
-        <span aria-hidden="true" className="text-[13px] font-bold text-brand-navy/50">{isEn ? 'עב' : 'EN'}</span>
       </button>
     </div>
   );
@@ -528,7 +509,6 @@ export default function Navbar() {
 
               <div className="flex items-center justify-end gap-0.5 sm:gap-1">
                 {/* Phones have these in the menu instead: the bar is full there. */}
-                <LanguageButton className="hidden sm:inline-flex" />
                 <ThemeButton className="hidden sm:inline-flex" iconClass={iconClass} />
                 {user ? (
                   <div ref={accountRef} className="relative">

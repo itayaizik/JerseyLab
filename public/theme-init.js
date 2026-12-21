@@ -13,16 +13,6 @@
   var path = window.location.pathname;
   var onEnglish = path === '/en' || path.indexOf('/en/') === 0;
 
-  try {
-    // Admin, account and the one-off links are the shop's own tools; they are
-    // Hebrew and must never be redirected out from under a signed-in owner.
-    var redirectable = !onEnglish && !/^\/(admin|login|register|forgot-password|reset-password|profile|wishlist|review|mystery-box\/join)(\/|$)/.test(path);
-    if (redirectable && localStorage.getItem('jl_lang') === 'en') {
-      window.location.replace('/en' + (path === '/' ? '' : path) + window.location.search + window.location.hash);
-      return;
-    }
-  } catch (e) { /* storage blocked - the Hebrew site it is */ }
-
   if (onEnglish) {
     root.setAttribute('lang', 'en');
     root.setAttribute('dir', 'ltr');

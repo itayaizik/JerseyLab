@@ -69,8 +69,8 @@ const shirts = await fetchShirts({ label: 'sitemap' });
 
 // Each page, then the same page in English where there is one.
 function pageEntries(route, hasEnglish) {
-  const entry = { ...route, alternate: hasEnglish };
-  return hasEnglish ? [urlEntry(entry), urlEntry({ ...entry, lang: 'en' })] : [urlEntry(entry)];
+  // The English site is switched off (/en redirects to the Hebrew page).
+  return [urlEntry({ ...route, alternate: false })];
 }
 
 const entries = [
