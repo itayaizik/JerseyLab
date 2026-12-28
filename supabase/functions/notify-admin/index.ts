@@ -38,6 +38,28 @@ function esc(value: unknown): string {
     .replace(/"/g, '&quot;');
 }
 
+// Asks the database whether this mail may go out (claim_mail in
+// supabase/security_hardening.sql). The public key can call this function, so
+// the limits live where a caller cannot skip them.
+async function claimMail(args: Record<string, unknown>): Promise<string> {
+  const url = Deno.env.get('SUPABASE_URL');
+  let key = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '';
+  if (!key) {
+    try { key = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') ?? '{}').default ?? ''; } catch { /* not set */ }
+  }
+  if (!url || !key) return 'error';
+  try {
+    const res = await fetch(`${url}/rest/v1/rpc/claim_mail`, {
+      method: 'POST',
+      headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(args),
+    });
+    return res.ok ? String(await res.json()) : 'error';
+  } catch {
+    return 'error';
+  }
+}
+
 interface NotifyPayload {
   kind?: 'order' | 'enquiry';
   title?: string;
@@ -75,6 +97,12 @@ Deno.serve(async (req) => {
 
   const title = (payload.title || '').trim();
   if (!title) return json({ error: 'title is required' }, 400);
+
+  // Only an explicit "too many" stops the mail. If the check itself fails the
+  // owner still hears about the order.
+  if (await claimMail({ p_kind: 'admin' }) === 'limited') {
+    return json({ error: 'too many notifications, try later' }, 429);
+  }
 
   const isOrder = payload.kind !== 'enquiry';
   const accent = isOrder ? '#E8622A' : '#1B2A4A';

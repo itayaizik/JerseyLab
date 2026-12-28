@@ -118,6 +118,8 @@ $$;
 
 -- Finding a group by the code, for an organiser coming back on another
 -- device. Returns what the builder needs to take the group over again.
+-- security_hardening.sql replaces this with a version that limits guessing:
+-- run that file again after this one.
 create or replace function public.find_mystery_group_by_code(p_code text)
 returns jsonb
 language plpgsql

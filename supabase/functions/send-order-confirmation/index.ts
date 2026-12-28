@@ -58,6 +58,28 @@ function esc(value: unknown): string {
 
 const money = (n: unknown) => `₪${esc(Math.round(Number(n) || 0))}`;
 
+// Asks the database whether this mail may go out (claim_mail in
+// supabase/security_hardening.sql). The public key can call this function, so
+// the limits live where a caller cannot skip them.
+async function claimMail(args: Record<string, unknown>): Promise<string> {
+  const url = Deno.env.get('SUPABASE_URL');
+  let key = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY') ?? '';
+  if (!key) {
+    try { key = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') ?? '{}').default ?? ''; } catch { /* not set */ }
+  }
+  if (!url || !key) return 'error';
+  try {
+    const res = await fetch(`${url}/rest/v1/rpc/claim_mail`, {
+      method: 'POST',
+      headers: { apikey: key, Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify(args),
+    });
+    return res.ok ? String(await res.json()) : 'error';
+  } catch {
+    return 'error';
+  }
+}
+
 interface Detail { label?: string; value?: string }
 
 interface OrderItem {
@@ -267,6 +289,11 @@ Deno.serve(async (req: Request) => {
   if (!Array.isArray(items) || items.length === 0 || items.length > 60) {
     return json({ error: 'items must be a non-empty array' }, 400);
   }
+
+  // Only for an order placed in the last hour, to the address on that order,
+  // once.
+  const claim = await claimMail({ p_kind: 'confirmation', p_order_id: String(order_id ?? ''), p_email: email });
+  if (claim !== 'ok') return json({ error: 'not sent', reason: claim }, claim === 'error' ? 500 : 403);
 
   const totals: Totals = {
     total: Number(total) || 0,

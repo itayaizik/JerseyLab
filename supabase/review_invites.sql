@@ -39,6 +39,7 @@ as $$
   );
 $$;
 
+-- Replaced by security_hardening.sql: run that file again after this one.
 create or replace function public.get_review_invite(p_id text)
 returns jsonb
 language plpgsql

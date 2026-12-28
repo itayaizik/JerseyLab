@@ -49,7 +49,7 @@ export const FAQ_EN = [
   {
     id: 'en-shipping',
     question: 'What does shipping cost and how long does it take?',
-    answer: 'Delivery is 25 ₪, and free on orders over 250 ₪. You choose in the cart between delivery and collecting from Kiryat Ono, which is free, and the total updates as you choose. A shirt held in Israel arrives within 7 working days; a made-to-order shirt within 3 weeks.',
+    answer: 'Delivery is 25 ₪, and free on orders over 250 ₪. You choose in the cart between delivery and collecting from Kiryat Ono, which is free, and the total updates as you choose. An order arrives within 3 weeks of being confirmed.',
   },
   {
     id: 'en-fan-player',
@@ -64,7 +64,7 @@ export const FAQ_EN = [
   {
     id: 'en-kids',
     question: 'Do you have shirts for children?',
-    answer: 'Yes. Choose "Kids" on the product page and the sizes switch to kids sizes by height, from 14 to 28. A kids kit is the shirt with matching shorts, costs 115 ₪, and the name and number are included. Kids kits are not available for retro designs or for shirts held in stock in Israel.',
+    answer: 'Yes. Choose "Kids" on the product page and the sizes switch to kids sizes by height, from 14 to 28. A kids kit is the shirt with matching shorts, costs 115 ₪, and the name and number are included. Kids kits are not available for retro designs.',
   },
   {
     id: 'en-authentic',

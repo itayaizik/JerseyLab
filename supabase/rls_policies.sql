@@ -226,9 +226,9 @@ alter table reviews_raw add column if not exists show_in_proofs boolean not null
 -- NOTE: create the bucket by hand first - Storage > New bucket > name
 -- "review-images" > Public bucket: ON.
 
+-- No read policy: a public bucket serves its files without one, and a policy
+-- here would let anyone list them all (see security_hardening.sql).
 drop policy if exists "public read review images" on storage.objects;
-create policy "public read review images" on storage.objects for select
-  using (bucket_id = 'review-images');
 
 drop policy if exists "authenticated upload review images" on storage.objects;
 create policy "authenticated upload review images" on storage.objects for insert
@@ -330,9 +330,8 @@ create policy "admin full access shirt requests" on shirt_requests_raw for all
 -- (2 MB is plenty; the client downscales to 1600px before uploading), since
 -- this is the one bucket a logged-out visitor can write to.
 
+-- No read policy, for the same reason as the review photos above.
 drop policy if exists "public read request images" on storage.objects;
-create policy "public read request images" on storage.objects for select
-  using (bucket_id = 'request-images');
 
 drop policy if exists "anyone upload request images" on storage.objects;
 create policy "anyone upload request images" on storage.objects for insert

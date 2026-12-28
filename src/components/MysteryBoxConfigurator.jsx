@@ -742,7 +742,12 @@ function ReturnByCode({ fid, onFound }) {
     setError('');
     const result = await findGroupByCode(digits);
     setBusy(false);
-    if (!result.ok) { setError(t('לא מצאנו קבוצה עם הקוד הזה.', "We couldn't find a group with that code.")); return; }
+    if (!result.ok) {
+      setError(result.reason === 'not_found'
+        ? t('לא מצאנו קבוצה עם הקוד הזה.', "We couldn't find a group with that code.")
+        : result.message);
+      return;
+    }
     onFound(result);
   };
 

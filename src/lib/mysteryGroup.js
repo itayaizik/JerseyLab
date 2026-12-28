@@ -84,6 +84,7 @@ const REASONS = {
   full: () => t('בקבוצה כבר יש את מספר הבוקסים המקסימלי.', 'This group already has the maximum number of boxes.'),
   name_required: () => t('צריך למלא שם', 'Please fill in a name'),
   size_required: () => t('צריך לבחור מידה', 'Please choose a size'),
+  busy: () => t('היו יותר מדי ניסיונות. נסו שוב בעוד שעה.', 'Too many attempts. Please try again in an hour.'),
   unavailable: () => t('משהו השתבש. נסו שוב בעוד רגע.', 'Something went wrong. Please try again in a moment.'),
 };
 export const groupReason = (reason) => (REASONS[reason] || REASONS.unavailable)();
