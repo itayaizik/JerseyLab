@@ -209,7 +209,7 @@ const hero = await fetchHeroImages({ label: 'prerender' });
 // `shareTitle` splits the tab from the card a shared link draws. Only the home
 // page uses it: its tab is just the brand name, while the card still has to say
 // what the site sells.
-function buildHead(html, { path, title, shareTitle, description, image, lang = 'he', alternate = true, preloadHero = false }) {
+function buildHead(html, { path, title, shareTitle, description, image, lang = 'he', alternate = false, preloadHero = false }) {
   const en = lang === 'en';
   const url = SITE_ORIGIN + (en ? enPath(path) : path);
   const social = shareTitle || title;
@@ -232,8 +232,8 @@ function buildHead(html, { path, title, shareTitle, description, image, lang = '
   // Google from reading the English side as a duplicate.
   const alternates = [
     `<link rel="canonical" href="${escapeHtml(url)}" />`,
-    // Only where the page exists in both languages. Pointing hreflang at a
-    // page with no English version is worse than not pointing at all.
+    // Off unless a page asks for it: the English site is switched off and /en
+    // redirects, and hreflang pointing at a redirect is an error to Google.
     ...(alternate ? [
       `<link rel="alternate" hreflang="he-IL" href="${escapeHtml(SITE_ORIGIN + path)}" />`,
       `<link rel="alternate" hreflang="en" href="${escapeHtml(SITE_ORIGIN + enPath(path))}" />`,
@@ -398,7 +398,7 @@ for (const shirt of shirts) {
   const description = en ? shirtDescriptionIn(shirt, true) : shirtDescription(shirt);
   const title = `${name} - JerseyLab`;
 
-  let html = buildHead(TEMPLATE, { path, title, description, image: shirt.main_image, lang, alternate: !!shirtNameEn(shirt) });
+  let html = buildHead(TEMPLATE, { path, title, description, image: shirt.main_image, lang });
   html = withJsonLd(html, {
     '@context': 'https://schema.org',
     '@graph': [
@@ -410,7 +410,7 @@ for (const shirt of shirts) {
           reviews: reviewsByShirt[shirt.id],
         }),
         ...(shirt.club || shirt.national_team
-          ? { audience: { '@type': 'Audience', name: en ? `${termIn(shirt.club || shirt.national_team, true)} fans` : `אוהדי ${shirt.club || shirt.national_team}` } }
+          ? { audience: { '@type': 'PeopleAudience', name: en ? `${termIn(shirt.club || shirt.national_team, true)} fans` : `אוהדי ${shirt.club || shirt.national_team}` } }
           : {}),
       },
       {
@@ -567,7 +567,7 @@ for (const source of COLLECTIONS) {
 const guideIndex = {
   path: '/guides',
   title: 'מדריכים - JerseyLab',
-  description: 'מדריכים על חולצות כדורגל: איך לזהות חולצה מקורית, ההבדל בין גרסת אוהד לגרסת שחקן, חולצות הרטרו המפורסמות, ומה קונים לאוהד.',
+  description: 'מדריכים על חולצות כדורגל: ההבדל בין גרסת אוהד לגרסת שחקן, חולצות הרטרו המפורסמות, ומה קונים לאוהד.',
   h1: 'מדריכים',
 };
 

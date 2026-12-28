@@ -19,20 +19,14 @@ function upsertMeta(selector, attrKey, attrValue, content) {
   el.setAttribute('content', content);
 }
 
-function upsertLink(rel, href, hreflang) {
-  const selector = hreflang ? `link[rel="${rel}"][hreflang="${hreflang}"]` : `link[rel="${rel}"]:not([hreflang])`;
-  let el = document.head.querySelector(selector);
+function upsertLink(rel, href) {
+  let el = document.head.querySelector(`link[rel="${rel}"]:not([hreflang])`);
   if (!el) {
     el = document.createElement('link');
     el.setAttribute('rel', rel);
-    if (hreflang) el.setAttribute('hreflang', hreflang);
     document.head.appendChild(el);
   }
   el.setAttribute('href', href);
-}
-
-function removeLink(rel, hreflang) {
-  document.head.querySelector(`link[rel="${rel}"][hreflang="${hreflang}"]`)?.remove();
 }
 
 // `shareTitle` is for the card WhatsApp and Facebook draw when the link is
@@ -40,8 +34,6 @@ function removeLink(rel, hreflang) {
 // wants to be short and the shared card still wants to say what the page is -
 // the home page, whose tab is just the brand name.
 export default function Seo({ title, shareTitle, description, image, type = 'website', canonicalPath, jsonLd, noindex = false, hebrewOnly = false }) {
-  // The Hebrew path of this page, whichever side we are on: what the two
-  // hreflang links are built from.
   const jsonLdStr = jsonLd ? JSON.stringify(jsonLd) : '';
 
   useEffect(() => {
@@ -75,17 +67,8 @@ export default function Seo({ title, shareTitle, description, image, type = 'web
     // Canonical URL
     upsertLink('canonical', url);
 
-    // The same page in the other language. Without these Google treats the
-    // English pages as duplicates of nothing and drops them.
-    if (noindex || hebrewOnly) {
-      removeLink('alternate', 'he-IL');
-      removeLink('alternate', 'en');
-      removeLink('alternate', 'x-default');
-    } else {
-      upsertLink('alternate', siteUrl(hebrewPath), 'he-IL');
-      upsertLink('alternate', siteUrl(pathInLang(hebrewPath, 'en')), 'en');
-      upsertLink('alternate', siteUrl(hebrewPath), 'x-default');
-    }
+    // No hreflang links: the English site is switched off and /en redirects
+    // here (vercel.json), so there is no second address to point at.
 
     // Structured data (JSON-LD)
     //

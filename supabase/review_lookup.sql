@@ -18,6 +18,7 @@ create or replace function public.phone_key(p_phone text)
 returns text
 language sql
 immutable
+set search_path = ''
 as $$
   select case
     when digits like '972%' then substring(digits from 4)

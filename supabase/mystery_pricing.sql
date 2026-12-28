@@ -68,6 +68,7 @@ create or replace function public.mystery_group_code()
 returns text
 language plpgsql
 volatile
+set search_path = public
 as $$
 declare
   candidate text;

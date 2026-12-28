@@ -75,8 +75,16 @@ alter table reviews_raw enable row level security;
 drop policy if exists "public read approved reviews" on reviews_raw;
 create policy "public read approved reviews" on reviews_raw for select using (approved = true);
 drop policy if exists "own review insert" on reviews_raw;
+-- A customer's review always starts out waiting for the admin: without the last
+-- three lines anyone signed in could publish their own, marked as a verified
+-- purchase, straight through the API.
 create policy "own review insert" on reviews_raw for insert
-  with check (user_id = auth.uid()::text);
+  with check (
+    user_id = (select auth.uid())::text
+    and approved is false
+    and verified_purchase is not true
+    and show_in_proofs is not true
+  );
 drop policy if exists "admin full access reviews" on reviews_raw;
 create policy "admin full access reviews" on reviews_raw for all using (public.is_admin()) with check (public.is_admin());
 
