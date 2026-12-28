@@ -10,6 +10,1591 @@
       "source": "/en/:path*",
       "destination": "/:path*",
       "permanent": true
+    },
+    {
+      "source": "/shirt/00be6129-cda7-486a-be57-48e7c264175c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2003-04-c264175c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0594e227fa8911c0839e9bea",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%97%D7%95%D7%A5-2026-27-839e9bea",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/06ec8291-4e8a-4c18-b730-2d0277763634",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98-%D7%A4%D7%90%D7%95%D7%9C%D7%99-%D7%91%D7%99%D7%AA-2026-27-77763634",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0740b139f75d73f6118779f8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2015-16-118779f8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0c1cac5fdaaa9888b56003e9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1995-96-b56003e9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0e2b58c585eb7023885968b4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-885968b4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0e5587a3-8d33-40e3-9967-bb93aa50fb13",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2021-22-aa50fb13",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0e87c7849434a55b43088740",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%99%D7%95%D7%A8%D7%95-2004-43088740",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/0f380e29-56e7-4912-a805-a16c89a06f1b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2010-11-89a06f1b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/145d370d951fe1970a5013d9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-%D7%95%D7%A8%D7%95%D7%93%D7%94-2025-0a5013d9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/1685471d-8698-470b-b0d0-2ffdb08ce64e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2015-16-b08ce64e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/171f1a56-4160-4fe2-a599-f179a439abe1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%98%D7%95%D7%98%D7%A0%D7%94%D7%90%D7%9D-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2018-19-a439abe1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/179cc7d625ded64940d8260e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-40d8260e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/19114989-a5de-422a-a375-28c2d889dd88",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1998-d889dd88",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/198ba618dd79891b8c947322",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%97%D7%95%D7%A5-2026-27-8c947322",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/19c32202-83de-4b0e-8972-f914c7ecd7be",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2003-04-c7ecd7be",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/1c5a062c-bbdb-4b55-a6bf-b248f444ceac",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2018-19-f444ceac",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/1db6133d-a7f7-4f8a-b2bb-08560c4a62cc",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2003-04-0c4a62cc",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/1e1b106d-0480-45f7-84f3-4ce2f08c2230",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2020-21-f08c2230",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/20ea312242ec83f90dd03f48",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-0dd03f48",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/217af51515a9503a4371d050",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%97%D7%95%D7%A5-2025-26-4371d050",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/2390edfd-f102-40fa-bb49-56ee3b3219a9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2016-17-3b3219a9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/2399324a-3ded-4667-a379-d58424f69515",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-2026-27-%D7%92%D7%95%D7%A8%D7%9F-24f69515",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/23e1899c-b39d-44aa-ad78-4bdba6e8932a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%99%D7%95%D7%A7%D7%90%D7%A1%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1995-96-a6e8932a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/25e745d3-5dd4-4672-9e28-f8bfa9ff9b7b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9C%D7%A6%D7%94-%D7%97%D7%95%D7%A5-2026-27-%D7%92%D7%90%D7%A0%D7%93%D7%9C%D7%9E%D7%9F-a9ff9b7b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/2b304720-8062-4b16-b9fd-3f7422e1a212",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%97%D7%95%D7%A5-2026-27-%D7%92%D7%95%D7%A8%D7%9F-22e1a212",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/2c5d11109fdd3ea0ccd3b7ac",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%97%D7%99%D7%A4%D7%94-%D7%91%D7%99%D7%AA-2022-23-ccd3b7ac",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3045dcb04942a6fbdf6ee6a6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-df6ee6a6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3131ead57b24e4e19d3a3153",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%A0%D7%93%D7%94-%D7%91%D7%99%D7%AA-2026-9d3a3153",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/33d30afa978bd8a9af428b46",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-af428b46",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/372bf591-b9ee-42ce-bfda-7f389dafaf43",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%95%D7%9E%D7%90-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2000-01-9dafaf43",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3850cc94296728c0b7d91977",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2026-27-b7d91977",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3a56619b-a1ad-4cc4-9066-810220cd561a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98-%D7%A4%D7%90%D7%95%D7%9C%D7%99-%D7%97%D7%95%D7%A5-%D7%A8%D7%98%D7%A8%D7%95-1994-20cd561a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3b2e3767-98df-4161-b60e-dfb8a50cb3bb",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94-%D7%97%D7%95%D7%A5-2026-27-a50cb3bb",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3b476b5f-badd-4c60-be65-363fc72faf73",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94-%D7%9E%D7%A1%D7%99-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-c72faf73",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/3dd106fd-a22e-4cbb-aee3-d69b40fccd3d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2006-07-40fccd3d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/42a97dfd-684b-408e-ab49-835063e488af",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9C%D7%A6%D7%94-%D7%91%D7%99%D7%AA-2026-27-%D7%92%D7%90%D7%A0%D7%93%D7%9C%D7%9E%D7%9F-63e488af",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/431dc5e4-99e9-4da4-ad28-81dd53a7352c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2014-53a7352c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/45266d7f-1369-42ba-8ad6-66f2e9cfcb4e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A4%D7%95%D7%9C%D7%94%D7%90%D7%9D-%D7%91%D7%99%D7%AA-2022-23-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-e9cfcb4e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/452cb4f9877a7287524003cb",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-524003cb",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/45608de47a58e05b7b330ad6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%97%D7%95%D7%A5-2025-26-7b330ad6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/4969538656e93a050713b195",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%9E%D7%A8%D7%95%D7%A7%D7%95-%D7%91%D7%99%D7%AA-2026-0713b195",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/4d943909-3be3-48f9-9c9c-e2b8888e1f01",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2009-10-888e1f01",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/4de1e2f6c33759c4f04b03a5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2004-05-f04b03a5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/4e0451a2-775a-4f9e-afed-2f1c48d1620c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A7%D7%A8%D7%99%D7%A1%D7%98%D7%9C-%D7%A4%D7%90%D7%9C%D7%90%D7%A1-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-%D7%97%D7%9C%D7%90%D7%99%D7%9C%D7%99-48d1620c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/4e23b2e4-fdc8-4b51-a889-fad5480c58ab",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2006-07-480c58ab",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/4f9f3c3f-b627-479f-8bf8-76090510329f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%95%D7%95%D7%A1%D7%98%D7%94%D7%90%D7%9D-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-0510329f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/50a15cb88320e23ceea2c25b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%A8%D7%95%D7%90%D7%98%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-eea2c25b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/52611b7f19a8915f2c93c6c9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%91%D7%99%D7%AA-2025-26-2c93c6c9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/53953b21f7172f6ea6326573",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%A8%D7%95%D7%90%D7%98%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-a6326573",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/54d32636-8d79-4d63-b9e1-5badd649d25d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1995-96-d649d25d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/54f3187e985631f5900e24c8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-900e24c8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/5553a91e763d806d3280c6d8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-3280c6d8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/5613fea654569cb908f718c0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%91%D7%99%D7%AA-2025-26-08f718c0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/58c02c5b-0615-4d02-a506-948b7906a717",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1999-00-7906a717",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/5d23c0b0f96ac3f6e766205b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-2025-26-e766205b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/5dbebed255c7872525ee8f1d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1998-99-25ee8f1d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/5f9a3512-bf33-420d-a5ec-762a10f8b269",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2021-22-10f8b269",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/5fd3fa25-4f1d-4259-9a32-e91661dc9947",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98-%D7%A4%D7%90%D7%95%D7%9C%D7%99-%D7%97%D7%95%D7%A5-2026-27-61dc9947",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/61b2da3a0795e7a9b8c0447b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-b8c0447b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6238d8fa-134b-48a4-8e47-d49a37aa61e2",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1997-98-37aa61e2",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/62ac199a-32a3-46a9-a742-c14fd301c2b1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%97%D7%99%D7%A4%D7%94-%D7%91%D7%99%D7%AA-2026-27-d301c2b1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/63231b67f488cb22188bb7c6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2012-13-188bb7c6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6474b06f-1c4b-4471-b23b-d6a88a1aae4e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2010-11-%D7%91%D7%A0%D7%99%D7%95%D7%9F-8a1aae4e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/66024a8d8527397cb527353e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-2025-26-b527353e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/669da44f-b8e7-4405-aed2-8f5d0c1495ff",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%98%D7%95%D7%98%D7%A0%D7%94%D7%90%D7%9D-%D7%91%D7%99%D7%AA-2023-24-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-0c1495ff",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/67f0ffa7d0cf1d182fab31d0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%A0%D7%93%D7%94-%D7%97%D7%95%D7%A5-2026-2fab31d0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42ea92005950f7dc39e0a9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-2026-27-dc39e0a9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42ea92005950f7dc39e0aa",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2026-27-dc39e0aa",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42ea92005950f7dc39e0ab",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94-%D7%91%D7%99%D7%AA-2026-dc39e0ab",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42ea92005950f7dc39e0ad",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%91%D7%99%D7%AA-2026-dc39e0ad",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42ea92005950f7dc39e0ae",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%97%D7%95%D7%A5-2026-dc39e0ae",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42f6e68b63209ced68459d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94-%D7%97%D7%95%D7%A5-2026-ed68459d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42f7b0e330e1f254bcaf3d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-54bcaf3d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42f8f5cbcb01f19d6c3d93",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-9d6c3d93",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42f95f92c1022bd32b58b6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A1%D7%A4%D7%A8%D7%93-%D7%97%D7%95%D7%A5-2026-d32b58b6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a42f9bde65536e2bce211ee",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A1%D7%A4%D7%A8%D7%93-%D7%91%D7%99%D7%AA-2026-bce211ee",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a441fcb4b5c43aeba8783b1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A4%D7%AA-%D7%97%D7%95%D7%A5-2026-ba8783b1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a441fd1ce5203463533f436",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A4%D7%AA-%D7%91%D7%99%D7%AA-2026-3533f436",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4420b6c37cd3c4346c6f67",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-2026-346c6f67",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4420f327d5df6fe1b5d3c6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%97%D7%95%D7%A5-2026-e1b5d3c6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44217a6a5948b3145c5ca9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%91%D7%99%D7%AA-2026-145c5ca9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a442218213654bb81a2c925",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%97%D7%95%D7%A5-2026-81a2c925",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44230df3ccb344c3a2dc92",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%A6%D7%95%D7%AA-%D7%94%D7%91%D7%A8%D7%99%D7%AA-%D7%97%D7%95%D7%A5-2026-c3a2dc92",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a442353bcc9f17c4d9eb858",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%A6%D7%95%D7%AA-%D7%94%D7%91%D7%A8%D7%99%D7%AA-%D7%91%D7%99%D7%AA-2026-4d9eb858",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a442398479706e7ed7e4d6c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%9E%D7%A7%D7%A1%D7%99%D7%A7%D7%95-%D7%91%D7%99%D7%AA-2026-ed7e4d6c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4423d1a4cdb84efbb36986",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%9E%D7%A7%D7%A1%D7%99%D7%A7%D7%95-%D7%97%D7%95%D7%A5-2026-fbb36986",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44243e16514ca38c632cff",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%95%D7%9C%D7%95%D7%9E%D7%91%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-8c632cff",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4424d1c807de945ff8e6e1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%93%D7%A8%D7%95%D7%9D-%D7%A7%D7%95%D7%A8%D7%99%D7%90%D7%94-%D7%97%D7%95%D7%A5-2026-5ff8e6e1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a442530a48389cc22ddb2a0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%9C%D7%92%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-22ddb2a0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4425356a4e5af4601d7909",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%9C%D7%92%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-601d7909",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44255e38a7bbc04278b6f0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%93%D7%A8%D7%95%D7%9D-%D7%A7%D7%95%D7%A8%D7%99%D7%90%D7%94-%D7%91%D7%99%D7%AA-2026-4278b6f0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4425c5642f78b628f3d23e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%99%D7%A4%D7%9F-%D7%91%D7%99%D7%AA-2026-28f3d23e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4425f4d121cd11d950a04e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%99%D7%A4%D7%9F-%D7%97%D7%95%D7%A5-2026-d950a04e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44290ca30a598b08754527",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2002-03-08754527",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a442920ff93adf10ecff2b0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%91%D7%99%D7%AA-2026-27-0ecff2b0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a444dab32d1b4d876e04b3d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%91%D7%99%D7%AA-2026-27-76e04b3d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a444dacc33c4831c1889d4b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%99%D7%95%D7%A7%D7%90%D7%A1%D7%9C-%D7%91%D7%99%D7%AA-2026-27-c1889d4b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a444dad30df3968c0f08017",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A1%D7%98%D7%95%D7%9F-%D7%95%D7%99%D7%9C%D7%94-%D7%91%D7%99%D7%AA-2026-27-c0f08017",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a444db06a2d25963a5348b7",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%91%D7%99%D7%AA-2026-27-3a5348b7",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a444db33ec5d0f7c52ffb26",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-2026-27-c52ffb26",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a444db3de119f0b64d5ec91",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%91%D7%99%D7%AA-2026-27-64d5ec91",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44552ad3e4a0bd317d36a4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%A8%D7%98%D7%A8%D7%95-2008-09-317d36a4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44552d1152966510eb76a9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%A8%D7%98%D7%A8%D7%95-2006-07-10eb76a9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44552d1b206368537929ed",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%A8%D7%98%D7%A8%D7%95-2009-10-537929ed",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44552e1881a96c97914295",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%A8%D7%98%D7%A8%D7%95-1997-98-97914295",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44552e5271a3fac1328276",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%A8%D7%98%D7%A8%D7%95-2001-c1328276",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a44553164120c8c901761be",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%A8%D7%98%D7%A8%D7%95-2011-12-901761be",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445534d6f283140cdec3ff",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%95%D7%9C%D7%A0%D7%A1%D7%99%D7%94-%D7%A8%D7%98%D7%A8%D7%95-2000-01-0cdec3ff",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc24d2bcdb2536277b6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2001-02-536277b6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc452fcb4169f81fc68",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2011-12-9f81fc68",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc58d81a35ac11d44c4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2013-14-c11d44c4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc5e396f759a31dc5f1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2016-17-a31dc5f1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc7287fbd9286756e66",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2005-06-86756e66",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc884d22b03162fdd81",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2010-11-162fdd81",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc964cfdd9b33d7bba4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2014-15-33d7bba4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a445bc9a7570d4395dd84d8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2016-17-95dd84d8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464227ec3adc47b7c6fde5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2002-b7c6fde5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4647dcc4257e86dee2257d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1998-dee2257d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464864c4d87bef723f9a36",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%97%D7%95%D7%A5-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1998-723f9a36",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4648a9c2efb63f8c622ac3",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%97%D7%95%D7%A5-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2002-8c622ac3",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464a1c3954d1ff454e34c8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1988-454e34c8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464a8108fffc55f868176b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%97%D7%95%D7%A5-%D7%A8%D7%98%D7%A8%D7%95-1988-f868176b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464aaf9590f77dbd304077",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%91%D7%99%D7%AA-2024-bd304077",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464c08e60bca10852725ad",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%94%D7%95%D7%9C%D7%A0%D7%93-%D7%97%D7%95%D7%A5-2024-852725ad",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464d88083b2108ded75e5e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-2024-ded75e5e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464ddf3c54e70404c83596",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%97%D7%95%D7%A5-2024-04c83596",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464e296f0d163240b94e1f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%97%D7%95%D7%A5-2024-40b94e1f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464e6c312e4f1262cc44b4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%91%D7%99%D7%AA-2024-62cc44b4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464ea36598ef08b54bc74e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%94-%D7%97%D7%95%D7%A5-2024-b54bc74e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464efd949d97114e723557",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-2024-4e723557",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464f2acc8185b52f0dee13",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A1%D7%A4%D7%A8%D7%93-%D7%91%D7%99%D7%AA-2024-2f0dee13",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464f8079c03352d971ac17",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A1%D7%A4%D7%A8%D7%93-%D7%97%D7%95%D7%A5-2024-d971ac17",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a464ff1ad6d7c9fba64614b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-2024-ba64614b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4651264d8511f6b1bd7a79",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A4%D7%AA-%D7%91%D7%99%D7%AA-2024-b1bd7a79",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46515c2d63ff270e7cfcd0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%A8%D7%95%D7%90%D7%98%D7%99%D7%94-%D7%91%D7%99%D7%AA-2024-0e7cfcd0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4651936507e3d25570ec4d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%A8%D7%95%D7%90%D7%98%D7%99%D7%94-%D7%97%D7%95%D7%A5-2024-5570ec4d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d25dd92812221a441c3a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1997-98-1a441c3a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d25e3bc0dd2fcda64628",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%91%D7%99%D7%AA-2025-26-cda64628",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d25eb1ce3bf692b62368",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%9C%D7%99%D7%92%D7%AA-%D7%94%D7%90%D7%9C%D7%95%D7%A4%D7%95%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2010-11-92b62368",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d265611ebf3db9f67b52",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%97%D7%95%D7%A5-2025-26-b9f67b52",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d268157bea4c00e2618d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%AA-2024-25-00e2618d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d2684c213a4188ae3641",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%97%D7%99%D7%A4%D7%94-%D7%91%D7%99%D7%AA-2025-26-88ae3641",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d2699c114a826780601c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%97%D7%95%D7%A5-2024-25-6780601c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d269a853488dd707f44f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2-%D7%91%D7%99%D7%AA-2025-26-d707f44f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d26a1460358ba62d6c5e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%97%D7%99%D7%A4%D7%94-%D7%97%D7%95%D7%A5-2025-26-a62d6c5e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a46d26a3150a28780e91530",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-80e91530",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706e72896d14434b9caa4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2018-34b9caa4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706e7342fb96fa9f61163",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%95%D7%A7%D7%94-%D7%92%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2014-15-a9f61163",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706e81caa497542f7c055",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%97%D7%95%D7%A5-%D7%A8%D7%98%D7%A8%D7%95-2021-22-42f7c055",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706e84fbec8247026b1ce",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%95%D7%A7%D7%94-%D7%92%D7%95%D7%A0%D7%99%D7%95%D7%A8%D7%A1-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2020-21-7026b1ce",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706ea1c9c5b5563d0a361",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98-%D7%A4%D7%90%D7%95%D7%9C%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2000-01-63d0a361",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706eb764bef31bab12884",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98%D7%95%D7%A1-%D7%95%D7%A8%D7%95%D7%93%D7%94-%D7%A8%D7%98%D7%A8%D7%95-2012-13-bab12884",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706ebf7b85699534afe7d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A0%D7%95%D7%A8%D7%95%D7%95%D7%92%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-534afe7d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706ec961b1d0322d3ea16",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2014-15-22d3ea16",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706eca3c3a86a0eaa1cd3",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9C%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2015-16-0eaa1cd3",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706edd16b32fa5b0d88a7",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2012-5b0d88a7",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706eeba6536f4cb2ebf2d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2010-cb2ebf2d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706eeec179d616f66d895",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2001-03-6f66d895",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706ef065f15a0d0c31557",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2003-04-d0c31557",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706ef81ed6996f18be941",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2016-17-f18be941",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f03a9fa1a88d9fa8e5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2018-19-8d9fa8e5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f04abf2dc67c12be80",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2015-16-7c12be80",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f1288620cb9ecac209",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-2024-25-9ecac209",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f1a89d94dd9b897a88",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2012-13-9b897a88",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f2219bc9f318694931",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%95%D7%A0%D7%90%D7%A7%D7%95-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2016-17-18694931",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f3491c908ab1f1707c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%90%D7%99%D7%95-%D7%95%D7%99%D7%99%D7%A7%D7%90%D7%A0%D7%95-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1994-95-b1f1707c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a4706f389e643c5bc36a155",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2016-17-bc36a155",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47a725696574415ad46ada",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2011-12-5ad46ada",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47a886f5f58d1abcf5737e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2007-08-bcf5737e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47ad2f3ed3ea756e975ba8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-2024-25-6e975ba8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47adfc3d3ec84c9e6e4e09",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%97%D7%95%D7%A5-2024-25-9e6e4e09",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47ae54ed504854bd6c7c0d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2001-02-bd6c7c0d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47aefce566b32e6a039a7a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-2025-26-6a039a7a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47af562ca37bda3f19fe4c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1996-97-3f19fe4c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47afa61aec4141eaa1227a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%A8%D7%91%D7%99%D7%A2%D7%99%D7%AA-2023-24-eaa1227a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47aff26b2cdc0c5b74feac",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%97%D7%95%D7%A5-2026-27-5b74feac",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b1c49f605d00d35afc8c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%91%D7%99%D7%AA-2025-26-d35afc8c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b247595b3169f2763d4c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%97%D7%95%D7%A5-2025-26-f2763d4c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b26f346706d2a0f8ee9e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%91%D7%99%D7%AA-2024-25-a0f8ee9e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b3895af68d5da7c43cb6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-2025-26-a7c43cb6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b4f2de69a51b927efcb0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%98%D7%95%D7%98%D7%A0%D7%94%D7%90%D7%9D-%D7%91%D7%99%D7%AA-2025-26-927efcb0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b506418b9eea456911cd",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%98%D7%95%D7%98%D7%A0%D7%94%D7%90%D7%9D-%D7%97%D7%95%D7%A5-2025-26-456911cd",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b521046c2c08f2bc05b6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%98%D7%95%D7%98%D7%A0%D7%94%D7%90%D7%9D-%D7%97%D7%95%D7%A5-2024-25-f2bc05b6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b5bb6581939e662bb834",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%90%D7%A4%D7%95%D7%9C%D7%99-%D7%91%D7%99%D7%AA-2025-26-662bb834",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b63b308b2fec6035ad3c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%90%D7%A4%D7%95%D7%9C%D7%99-%D7%97%D7%95%D7%A5-2025-26-6035ad3c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b80131c19dc6fc3aea98",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A8%D7%98%D7%A8%D7%95-2012-13-fc3aea98",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b82f72a4824ed7b63c97",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2025-26-d7b63c97",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b8725341edf0c108bb41",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-c108bb41",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b87452a5169be33e8e65",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%97%D7%95%D7%A5-2025-26-e33e8e65",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b8c9a2334830350f42ac",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2024-25-350f42ac",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b91b6c53da912a1e1c44",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%97%D7%95%D7%A5-2024-25-2a1e1c44",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b99356e8b03c016caf20",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2023-24-016caf20",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47b9d6b92bf6e5b63c8568",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2024-25-b63c8568",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47ba9414c8c85b003f59c0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2024-25-003f59c0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bab06b1815279c9836fb",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%97%D7%95%D7%A5-2024-25-9c9836fb",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47baeb4f01ba423bdf21d3",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2024-25-3bdf21d3",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bb6adeb9f0c2af33a0b3",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-af33a0b3",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bb8f8cbdbe479f936807",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-2025-26-9f936807",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bba9ad225905f3512d45",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%97%D7%95%D7%A5-2025-26-f3512d45",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bd25d850de65fa68d191",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%95%D7%9E%D7%90-%D7%91%D7%99%D7%AA-2025-26-fa68d191",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bd2aaa7f40b63bdc615d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%95%D7%9E%D7%90-%D7%97%D7%95%D7%A5-2025-26-3bdc615d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bd4a9fb9b25bd252208d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%95%D7%9E%D7%90-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-d252208d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bd6c667027599f77f9da",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%95%D7%9E%D7%90-%D7%97%D7%95%D7%A5-2024-25-9f77f9da",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bf4443e8221cc4940137",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%99%D7%90%D7%9E%D7%99-%D7%91%D7%99%D7%AA-2025-26-c4940137",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bf4f42ab44aef1df995f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%99%D7%90%D7%9E%D7%99-%D7%97%D7%95%D7%A5-2025-26-f1df995f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bf8f2194e5706d4870e9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%99%D7%90%D7%9E%D7%99-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-6d4870e9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bfae0a212dec60da521d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%99%D7%90%D7%9E%D7%99-%D7%91%D7%99%D7%AA-2024-25-60da521d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a47bfe20163afb6d9ae027d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%99%D7%90%D7%9E%D7%99-%D7%97%D7%95%D7%A5-2024-25-d9ae027d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1c48ee2c9af559bb59",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%91%D7%99%D7%AA-2026-27-f559bb59",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1c542d4a3ae624450b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%97%D7%95%D7%A5-2026-27-e624450b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1d21312a6d0d7ed895",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%91%D7%99%D7%AA-2026-27-0d7ed895",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1d40c5730b242ab6f6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%97%D7%95%D7%A5-2026-27-242ab6f6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1e5753670bf3e91ff1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%97%D7%95%D7%A5-2026-27-f3e91ff1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1ee2d9e39297979e46",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%AA-2026-27-97979e46",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba1f90280a2c04c96ad2",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2-%D7%91%D7%99%D7%AA-2026-27-04c96ad2",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba20773d85c8799bdd9b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%A4%D7%9F-%D7%95%D7%A8%D7%95%D7%93%D7%94-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-2023-24-799bdd9b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6eba20ad371472e09b3d32",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-Bape-x-Inter-Miami-%D7%95%D7%A8%D7%95%D7%93%D7%94-e09b3d32",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd5539d8c74cfd90399",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-2026-27-cfd90399",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd5542d4a3ae624568e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%97%D7%95%D7%A5-2026-27-e624568e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd6d6f004d0ec9aa380",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-2026-27-ec9aa380",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd6e8f0f7c252cc7a47",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%97%D7%95%D7%A5-2026-27-52cc7a47",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd79caba14be67c0d39",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%99%D7%AA-2026-27-e67c0d39",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd8727a197fecdd3158",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%97%D7%95%D7%A5-2026-27-ecdd3158",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd946cb081997549ce0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%97%D7%95%D7%A5-2026-27-97549ce0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfd9f4c131a32f3f9697",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%97%D7%95%D7%A5-2026-27-2f3f9697",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfdada9a2a7f0aca7a80",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%97%D7%95%D7%A5-2026-27-0aca7a80",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfdb5793e17042712764",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95-%D7%91%D7%99%D7%AA-2026-27-42712764",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfdcff5925b5536cedc5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A0%D7%A4%D7%99%D7%A7%D7%94-%D7%91%D7%99%D7%AA-2026-27-536cedc5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfdd9ea759084d3ac293",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-4d3ac293",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfddcd2912b10aa285bd",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-0aa285bd",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6a6ebfde9736038bead6fc64",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%95%D7%A8%D7%95%D7%92%D7%95%D7%95%D7%90%D7%99-%D7%91%D7%99%D7%AA-2026-ead6fc64",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6cc7d238-b83a-42a8-8e04-9b9ac962e48e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%A8%D7%91%D7%99%D7%A2%D7%99%D7%AA-%D7%95%D7%A8%D7%95%D7%93%D7%94-2025-26-c962e48e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6d73c8fb-796d-41c5-b023-99111edd874c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%95%D7%95%D7%A1%D7%98%D7%94%D7%90%D7%9D-%D7%91%D7%99%D7%AA-2026-27-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-1edd874c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6df141e8-d3dc-419a-8b76-cdd9578f9b14",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2022-23-578f9b14",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/6e924dd610ee0ea25e5f2a05",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%97%D7%95%D7%A5-2025-26-5e5f2a05",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/70a6f7794cdd5c245847445d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%95%D7%A8%D7%95%D7%93%D7%94-2026-27-5847445d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/70bbf59a74ad0d45e87ff5b5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-2025-26-e87ff5b5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/7372caafb7341f32e272df09",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-e272df09",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/742f518f-82a0-46b8-89d4-c3cae6e381c4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A7%D7%A8%D7%99%D7%A1%D7%98%D7%9C-%D7%A4%D7%90%D7%9C%D7%90%D7%A1-%D7%91%D7%99%D7%AA-2026-27-%D7%97%D7%9C%D7%90%D7%99%D7%9C%D7%99-e6e381c4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/74b23d6a88e11fb3f1447e48",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1990-f1447e48",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/75c976fb-feb3-4599-9239-a929b6068f79",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%97%D7%99%D7%A4%D7%94-%D7%97%D7%95%D7%A5-2026-27-b6068f79",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/7893699679eadc182f320816",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-2f320816",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/7c0142bc1c982e0d095c01b9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-095c01b9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/7e937e35693461ae9e777d2d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%A0%D7%AA%D7%A0%D7%99%D7%94-%D7%91%D7%99%D7%AA-2026-27-9e777d2d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/7fff4812-db93-4632-9871-6e15e4b235b8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-e4b235b8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/82f29205e96a226e46dab778",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%97%D7%95%D7%A5-2025-26-46dab778",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/83cef8beed1c68a89d355059",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-9d355059",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/85e44886a59628510bc5f5c6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%99%D7%95%D7%A8%D7%95-1996-0bc5f5c6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/88fecbd0c30da86f705e76c8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-705e76c8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/89fe8428680b19cab092d1a3",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-b092d1a3",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/8b2612b4-5ea0-4599-bb4b-db81b462752e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2011-12-b462752e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/8e5227fd6de840e488df0b7a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%99%D7%A9%D7%A8%D7%90%D7%9C-%D7%9E%D7%94%D7%93%D7%95%D7%A8%D7%94-%D7%9E%D7%99%D7%95%D7%97%D7%93%D7%AA-2025-88df0b7a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/8f79c4155b4f90f633815881",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A7%D7%95%D7%9C%D7%95%D7%9E%D7%91%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-33815881",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/91679b62646172e1da0a99fc",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%91%D7%99%D7%AA-2025-26-da0a99fc",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/9332bf844cb72f0181a250e5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-81a250e5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/99764be6009f7adebe124572",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%97%D7%95%D7%A5-2025-26-be124572",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/997f5aafeef0153f11bf2617",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-11bf2617",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/9bf452764cea6a58aa9af29f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-aa9af29f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/9f8d19012f51f9c7250add40",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%97%D7%95%D7%A5-2026-27-250add40",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/a0f0f655-ca7b-4672-90f6-4bd61865356e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2011-12-1865356e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/a638ba5d-adb9-45f7-9cd3-67cae3a1033e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A7%D7%A8%D7%99%D7%A1%D7%98%D7%9C-%D7%A4%D7%90%D7%9C%D7%90%D7%A1-%D7%97%D7%95%D7%A5-2026-27-%D7%97%D7%9C%D7%90%D7%99%D7%9C%D7%99-e3a1033e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/a9003591-35d8-4697-97be-b05da6a38db6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%92%D7%A8%D7%9E%D7%A0%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2014-a6a38db6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/a95a6f6d-6570-4786-ae4f-bb55251bc6d5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%95%D7%95%D7%A1%D7%98%D7%94%D7%90%D7%9D-%D7%97%D7%95%D7%A5-2026-27-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-251bc6d5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/a97a8df7-f02b-41c1-86ed-287d575d62f0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%9C%D7%A6%D7%94-%D7%97%D7%95%D7%A5-2026-27-%D7%A8%D7%91%D7%99%D7%91%D7%95-575d62f0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/a996c9c87c084ff1c144af44",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A0%D7%95%D7%A8%D7%95%D7%95%D7%92%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-c144af44",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/aaa43949-16fd-4ca0-9bfc-756a39a758e8",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94-%D7%91%D7%99%D7%AA-2026-27-39a758e8",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/ab428e6d-a163-4fb8-83a8-ada8de575e34",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%9E%D7%99%D7%90%D7%9E%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2023-de575e34",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b0720b2640f1049878890187",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%9E%D7%A8%D7%95%D7%A7%D7%95-%D7%97%D7%95%D7%A5-2026-78890187",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b41c9587-7956-4e13-88bb-b5f1ffaf9d72",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2003-04-ffaf9d72",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b55364ea-82d2-4afa-a932-f895a54658ea",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A0%D7%98-%D7%A4%D7%90%D7%95%D7%9C%D7%99-%D7%97%D7%95%D7%A5-%D7%A8%D7%98%D7%A8%D7%95-2013-14-a54658ea",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b622241e-2cbb-4441-9a81-0eefe2995e67",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2019-20-e2995e67",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b6c6355a-567e-4164-8246-b3f86c59eb2e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%97%D7%99%D7%A4%D7%94-%D7%91%D7%99%D7%AA-2026-27-6c59eb2e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b765866b-93ab-4b31-b232-d8d05a059e61",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9C%D7%90%D7%A6%D7%99%D7%95-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1999-00-5a059e61",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b83bc2006dfbcf9e7be9d200",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2004-05-7be9d200",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/b8629b4c-0366-4284-9a03-051d5f5c28da",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2006-5f5c28da",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/ba932c70022a6d374eb9bf75",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1986-4eb9bf75",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/baf61a7b-9086-480c-8388-b32e62ed3acf",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%A4%D7%AA%D7%97-%D7%AA%D7%A7%D7%95%D7%95%D7%94-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-62ed3acf",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/bc888d9b-158f-4676-8f95-729c894b9fc1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1996-97-894b9fc1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/bcba1788bedfb244d309fbec",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%97%D7%95%D7%A5-2026-27-d309fbec",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/bd520f42-9415-49ea-839a-b90c36ebf539",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2002-03-36ebf539",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/bdbf7443e3c0ae33fb24e108",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%99%D7%AA%D7%A8-%D7%99%D7%A8%D7%95%D7%A9%D7%9C%D7%99%D7%9D-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1992-93-fb24e108",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/bf31d18e-d1c2-4b37-882b-025e0014a28f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%97%D7%99%D7%A4%D7%94-%D7%97%D7%95%D7%A5-2026-27-0014a28f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/c484e9b99f8764621a543b50",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%97%D7%95%D7%A5-2025-26-1a543b50",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/c560d739-705d-4a32-ade9-ad324c425222",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2002-4c425222",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/c56c8adcf8f2f66e748f598a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A4%D7%AA-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1998-748f598a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/c9d25b0d-c11d-41e6-b3da-0b5d4a9fbd1a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%91%D7%A8%D7%96%D7%99%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2018-4a9fbd1a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/ccd3c357adb81b7c5d7db4fd",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%90%D7%A4%D7%95%D7%9C%D7%99-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1987-88-5d7db4fd",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/cd50aab935d2f95ca097dfe6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A6%D7%9C%D7%A1%D7%99-%D7%91%D7%99%D7%AA-2025-26-a097dfe6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/cd535aa6-6b83-4957-aa16-89aa84d1414a",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A4%D7%99%D7%95%D7%A8%D7%A0%D7%98%D7%99%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1998-99-84d1414a",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/cda28378-3beb-410a-a9d2-5aac493a830f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9C%D7%99%D7%93%D7%A1-%D7%99%D7%95%D7%A0%D7%99%D7%99%D7%98%D7%93-%D7%91%D7%99%D7%AA-2024-25-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-493a830f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/d06cbbd8-073e-4df7-9833-64146e5b71ec",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%A8%D7%A1%D7%A0%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1997-98-6e5b71ec",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/d0d21158-16c5-4bbe-9d9e-9c85146153c4",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A8%D7%99%D7%90%D7%9C-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2000-01-146153c4",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/d200b65b-2e4a-4c09-b5b3-c8ebc26c49d0",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-%D7%92%D7%95%D7%A8%D7%9F-c26c49d0",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/d644e0210e359c5ff661f6f9",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%AA%D7%9C%D7%98%D7%99%D7%A7%D7%95-%D7%9E%D7%93%D7%A8%D7%99%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2013-14-f661f6f9",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/d8747703a42ed3dc5d19086d",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-5d19086d",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/d88d3b5e9f9e9794b9c80f7e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A1%D7%A4%D7%A8%D7%93-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2010-b9c80f7e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/da413718-71a9-416d-af10-2ed40ee1dfb5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%9C%D7%A6%D7%94-%D7%91%D7%99%D7%AA-2026-27-%D7%A8%D7%91%D7%99%D7%91%D7%95-0ee1dfb5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/dafeaf06-bbda-4871-a0b2-d0cc5f19c94b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%98%D7%95%D7%98%D7%A0%D7%94%D7%90%D7%9D-%D7%91%D7%99%D7%AA-2025-26-%D7%A1%D7%95%D7%9C%D7%95%D7%9E%D7%95%D7%9F-5f19c94b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/db672dd0bc75807d66e804c1",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%90%D7%99%D7%99%D7%A8%D7%9F-%D7%9E%D7%99%D7%A0%D7%9B%D7%9F-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-66e804c1",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/df8cb8b92d274449000fb71e",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%A0%D7%A6%D7%A1%D7%98%D7%A8-%D7%A1%D7%99%D7%98%D7%99-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2025-26-000fb71e",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/dfc6311ee054b1f6a6f2f4f6",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%9B%D7%91%D7%99-%D7%A0%D7%AA%D7%A0%D7%99%D7%94-%D7%97%D7%95%D7%A5-2026-27-a6f2f4f6",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e06d785f3962c1a3b0af53e5",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%A9%D7%9C%D7%99%D7%A9%D7%99%D7%AA-2026-27-b0af53e5",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e16d06287e4146fb99c20f23",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%95%D7%A8%D7%95%D7%92%D7%95%D7%95%D7%90%D7%99-%D7%97%D7%95%D7%A5-2026-99c20f23",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e2be3571-6ef5-4731-b4a3-c72be722c3a3",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A4%D7%95%D7%A8%D7%98%D7%95%D7%92%D7%9C-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%99%D7%95%D7%A8%D7%95-2016-e722c3a3",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e32ac2fb-cc88-4756-9f03-78ba4aaa5c7b",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2004-05-4aaa5c7b",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e3ccef3e9811108f1ddd5279",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%94%D7%A4%D7%95%D7%A2%D7%9C-%D7%91%D7%90%D7%A8-%D7%A9%D7%91%D7%A2-%D7%A8%D7%98%D7%A8%D7%95-2026-27-1ddd5279",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e65ac0a4-4fab-4ec9-8d4f-ab96b67a5819",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%90%D7%99%D7%A0%D7%98%D7%A8-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2020-21-b67a5819",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/e9b12e7d4b92148c16a43252",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%97%D7%95%D7%A5-2025-26-16a43252",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/ee0fa770-594f-44a2-afeb-0c260f865406",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%A6%D7%A8%D7%A4%D7%AA-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2006-0f865406",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/f10f8c2f-4459-4276-bc76-ee678416165c",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-1994-8416165c",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/f1f336ec3e98e66ec6b234cd",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%9E%D7%99%D7%9C%D7%90%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1988-89-c6b234cd",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/f3992adfcdce6bbe06649d37",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%99%D7%98%D7%9C%D7%99%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2006-06649d37",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/fbeaff384d71814dca12e08f",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%91%D7%A8%D7%A6%D7%9C%D7%95%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-1998-99-ca12e08f",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/fbfddcdd34dbd36701cd5339",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%99%D7%95%D7%91%D7%A0%D7%98%D7%95%D7%A1-%D7%91%D7%99%D7%AA-2025-26-01cd5339",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/fc251d15-926c-450e-99e3-ef8c7c0800ab",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A0%D7%91%D7%97%D7%A8%D7%AA-%D7%90%D7%A8%D7%92%D7%A0%D7%98%D7%99%D7%A0%D7%94-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-%D7%9E%D7%95%D7%A0%D7%93%D7%99%D7%90%D7%9C-2022-7c0800ab",
+      "permanent": true
+    },
+    {
+      "source": "/shirt/fedc86bd-4c7f-4289-86bb-c5f4121590fa",
+      "destination": "/shirt/%D7%97%D7%95%D7%9C%D7%A6%D7%AA-%D7%A1%D7%A4%D7%95%D7%A8%D7%98%D7%99%D7%A0%D7%92-%D7%9C%D7%99%D7%A1%D7%91%D7%95%D7%9F-%D7%91%D7%99%D7%AA-%D7%A8%D7%98%D7%A8%D7%95-2002-03-121590fa",
+      "permanent": true
     }
   ],
   "rewrites": [
@@ -22,107 +1607,107 @@
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-bd632cae)",
+      "source": "/shirt/:slug(.*bd632cae)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-74507c85)",
+      "source": "/shirt/:slug(.*74507c85)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-44a89683)",
+      "source": "/shirt/:slug(.*44a89683)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-41f4f11f)",
+      "source": "/shirt/:slug(.*41f4f11f)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-96707f07)",
+      "source": "/shirt/:slug(.*96707f07)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-d8deb347)",
+      "source": "/shirt/:slug(.*d8deb347)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-94dea243)",
+      "source": "/shirt/:slug(.*94dea243)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-a86bb476)",
+      "source": "/shirt/:slug(.*a86bb476)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-7e804fad)",
+      "source": "/shirt/:slug(.*7e804fad)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-8bed0347)",
+      "source": "/shirt/:slug(.*8bed0347)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-1a6db922)",
+      "source": "/shirt/:slug(.*1a6db922)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-46d017c0)",
+      "source": "/shirt/:slug(.*46d017c0)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-7c6f2f93)",
+      "source": "/shirt/:slug(.*7c6f2f93)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-d4836a30)",
+      "source": "/shirt/:slug(.*d4836a30)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-99f51702)",
+      "source": "/shirt/:slug(.*99f51702)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-47de6feb)",
+      "source": "/shirt/:slug(.*47de6feb)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-1426dd09)",
+      "source": "/shirt/:slug(.*1426dd09)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-f32b9a58)",
+      "source": "/shirt/:slug(.*f32b9a58)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-97a41b7b)",
+      "source": "/shirt/:slug(.*97a41b7b)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-d926073e)",
+      "source": "/shirt/:slug(.*d926073e)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-9bf0844e)",
+      "source": "/shirt/:slug(.*9bf0844e)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-19b30fc5)",
+      "source": "/shirt/:slug(.*19b30fc5)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-dbf958d8)",
+      "source": "/shirt/:slug(.*dbf958d8)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-7d9e2892)",
+      "source": "/shirt/:slug(.*7d9e2892)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-3909305f)",
+      "source": "/shirt/:slug(.*3909305f)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-91b82436)",
+      "source": "/shirt/:slug(.*91b82436)",
       "destination": "/__removed"
     },
     {
@@ -142,67 +1727,67 @@
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-098cbd90)",
+      "source": "/shirt/:slug(.*098cbd90)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-098cbd90)",
+      "source": "/en/shirt/:slug(.*098cbd90)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-2d2cd495)",
+      "source": "/shirt/:slug(.*2d2cd495)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-2d2cd495)",
+      "source": "/en/shirt/:slug(.*2d2cd495)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-e422a951)",
+      "source": "/shirt/:slug(.*e422a951)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-e422a951)",
+      "source": "/en/shirt/:slug(.*e422a951)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-ea8f61fd)",
+      "source": "/shirt/:slug(.*ea8f61fd)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-ea8f61fd)",
+      "source": "/en/shirt/:slug(.*ea8f61fd)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-436c8afc)",
+      "source": "/shirt/:slug(.*436c8afc)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-436c8afc)",
+      "source": "/en/shirt/:slug(.*436c8afc)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-f7ab075c)",
+      "source": "/shirt/:slug(.*f7ab075c)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-f7ab075c)",
+      "source": "/en/shirt/:slug(.*f7ab075c)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-9c438273)",
+      "source": "/shirt/:slug(.*9c438273)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-9c438273)",
+      "source": "/en/shirt/:slug(.*9c438273)",
       "destination": "/__removed"
     },
     {
-      "source": "/shirt/:slug(.+-70b1b958)",
+      "source": "/shirt/:slug(.*70b1b958)",
       "destination": "/__removed"
     },
     {
-      "source": "/en/shirt/:slug(.+-70b1b958)",
+      "source": "/en/shirt/:slug(.*70b1b958)",
       "destination": "/__removed"
     },
     {

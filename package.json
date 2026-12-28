@@ -14,7 +14,8 @@
     "sitemap": "node scripts/generate-sitemap.mjs",
     "prerender": "node scripts/prerender.mjs",
     "facets": "node scripts/generate-facets.mjs",
-    "notify": "node scripts/notify-search-engines.mjs"
+    "notify": "node scripts/notify-search-engines.mjs",
+    "redirects": "node scripts/generate-id-redirects.mjs"
   },
   "dependencies": {
     "@radix-ui/react-accordion": "^1.2.3",
