@@ -207,7 +207,7 @@
     },
     {
       "source": "/((?!__removed$).*)",
-      "destination": "/"
+      "destination": "/app"
     }
   ],
   "headers": [

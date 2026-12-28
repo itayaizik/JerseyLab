@@ -304,6 +304,13 @@ function writePage(path, html) {
   writeFileSync(target, html, 'utf8');
 }
 
+// The page every address without a file of its own gets (vercel.json). It is
+// the clean template, written aside before the home page is written over
+// index.html: served the home page instead, a mistyped or removed shirt address
+// told a crawler it was the home page, canonical and all. No canonical here -
+// the app sets the right one, or noindex, once it knows what the address is.
+writePage('/app', withBody(TEMPLATE, ''));
+
 // --- pages ----------------------------------------------------------------
 
 const organisation = ORGANISATION;
