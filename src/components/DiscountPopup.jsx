@@ -173,7 +173,7 @@ export default function DiscountPopup() {
           </LiquidButton>
         )}
 
-        <button type="button" onClick={close} className="mt-4 block w-full text-[13px] text-brand-navy/45 transition hover:text-brand-navy/70">
+        <button type="button" onClick={close} className="mt-4 block w-full text-[13px] text-brand-navy/65 transition hover:text-brand-navy/70">
           {t('לא עכשיו', 'Not now')}
         </button>
       </div>

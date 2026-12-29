@@ -571,7 +571,7 @@ export default function CartDrawer({ open, onClose, user }) {
 
         {/* How much is left. People push harder the closer the end looks, and
             the only sign you had moved off the cart was the heading. */}
-        <p className="-mt-1 text-[13px] font-medium text-brand-navy/45">
+        <p className="-mt-1 text-[13px] font-medium text-brand-navy/65">
           {t('שלב אחרון מתוך שניים - הפרטים ושולחים.', 'Last step of two - your details, then send.')}
         </p>
 

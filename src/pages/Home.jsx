@@ -376,7 +376,7 @@ export default function Home() {
           <section className="shop-container mt-16 sm:mt-24" aria-labelledby="contact-heading">
             <div className="rounded-[2rem] bg-brand-mist px-6 py-12 text-center sm:py-16">
               <h2 id="contact-heading" className="shop-title">{t('רוצים לדבר איתנו?', 'Want to talk to us?')}</h2>
-              <p className="mx-auto mt-3 max-w-md text-base leading-relaxed text-brand-navy/60 sm:text-lg">
+              <p className="mx-auto mt-3 max-w-md text-base leading-relaxed text-brand-navy/70 sm:text-lg">
                 {t('שאלות על מידות, זמינות או הזמנה מיוחדת. עונים מהר בוואטסאפ ובאינסטגרם.', 'Questions about sizes, availability or a special order? We answer fast on WhatsApp and Instagram.')}
               </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">

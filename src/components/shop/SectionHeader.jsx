@@ -6,7 +6,7 @@ export default function SectionHeader({ id, title, subtitle, className = '' }) {
   return (
     <div className={`mx-auto max-w-3xl text-center ${className}`}>
       <h2 id={id} className="shop-title">{title}</h2>
-      {subtitle && <p className="mt-3 text-base leading-relaxed text-brand-navy/60 sm:text-lg">{subtitle}</p>}
+      {subtitle && <p className="mt-3 text-base leading-relaxed text-brand-navy/70 sm:text-lg">{subtitle}</p>}
     </div>
   );
 }

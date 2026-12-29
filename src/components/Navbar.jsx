@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useRef, useId } from 'react';
+import React, { useState, useEffect, useLayoutEffect, useRef, useId } from 'react';
 import LiquidButton from '@/components/shop/LiquidButton';
 import { shirtPath } from '@/lib/shirtSlug';
 import { Link, useNavigate, useLocation } from 'react-router-dom';
@@ -354,7 +354,10 @@ export default function Navbar() {
   // Measured only at rest. Once the page scrolls, the header lifts into a
   // floating card and drops its second row; if the spacer followed it down,
   // the page would jump by that row's height mid-scroll.
-  useEffect(() => {
+  //
+  // Before the first paint, not after it: painted with no room reserved, the
+  // page showed under the header and then dropped by its height.
+  useLayoutEffect(() => {
     const el = headerRef.current;
     if (!el) return;
     const sync = () => { if (!floatingRef.current) setHeaderHeight(el.getBoundingClientRect().height); };

@@ -36,7 +36,7 @@ export default function KidsSizeSelector({ value, onChange, invalid = false }) {
             >
               <span dir="ltr" className="text-[17px] font-bold tabular-nums text-brand-navy">{size}</span>
               <span dir="ltr" className="text-[11px] tabular-nums text-brand-navy/55">{row.height} {t('ס"מ', 'cm')}</span>
-              <span className="text-[11px] text-brand-navy/45">{t(`גיל ${row.age}`, `Age ${row.age}`)}</span>
+              <span className="text-[11px] text-brand-navy/65">{t(`גיל ${row.age}`, `Age ${row.age}`)}</span>
             </button>
           );
         })}

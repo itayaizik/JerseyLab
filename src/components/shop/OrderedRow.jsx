@@ -57,7 +57,7 @@ export default function OrderedRow({ items, className = '' }) {
         className="relative flex w-full items-center gap-2.5 rounded-2xl bg-brand-mist p-2 text-start transition hover:bg-brand-mist-dark">
         <Thumb image={first.image} />
         <span className="min-w-0 flex-1">
-          <span className="block text-[11px] font-semibold uppercase tracking-wide text-brand-navy/45">
+          <span className="block text-[11px] font-semibold uppercase tracking-wide text-brand-navy/65">
             {t(`ההזמנה · ${shown.length} פריטים`, `Ordered · ${shown.length} items`)}
           </span>
           {/* The first shirt's name, and nothing after it: a "+4 more" tacked
@@ -117,7 +117,7 @@ function ItemRow({ item, label, onNavigate }) {
       <Thumb image={item.image} />
       <span className="min-w-0 flex-1 text-start">
         {label && (
-          <span className="block text-[11px] font-semibold uppercase tracking-wide text-brand-navy/45">{label}</span>
+          <span className="block text-[11px] font-semibold uppercase tracking-wide text-brand-navy/65">{label}</span>
         )}
         <span className="block truncate text-[13px] font-semibold text-brand-navy">{item.label}</span>
       </span>

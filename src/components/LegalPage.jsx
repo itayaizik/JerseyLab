@@ -40,7 +40,7 @@ export default function LegalPage({ title, description, path, intro, updated, ch
         title={shownTitle}
         description={isEn ? 'This document is published in Hebrew, which is the binding version. For any question about it, contact us and we will gladly explain in English.' : intro}
       >
-        <p className="mt-4 text-sm text-brand-navy/45">
+        <p className="mt-4 text-sm text-brand-navy/65">
           {t('עודכן לאחרונה:', 'Last updated:')} <span dir="ltr">{updated || BUSINESS.lastUpdated}</span>
         </p>
       </CollectionHero>

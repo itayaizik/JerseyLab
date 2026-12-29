@@ -112,7 +112,7 @@ export default function LegionnairesSection({ title, shirts = [], user, wishlist
                   <span className={`block text-[13px] sm:text-sm ${selected ? 'font-bold text-brand-orange-ink' : 'font-medium text-brand-navy/80 group-hover:text-brand-navy'}`}>
                     {term(player.name)}
                   </span>
-                  <span className="mt-0.5 block text-[11px] text-brand-navy/45">
+                  <span className="mt-0.5 block text-[11px] text-brand-navy/65">
                     {count > 0
                       ? t(`${count} חולצות`, `${count} shirts`)
                       : player.club ? term(player.club) : t('בקרוב', 'Soon')}
