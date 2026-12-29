@@ -75,7 +75,7 @@ export default function MysteryBoxPromo() {
                     </span>
                     <div className="mt-4 lg:mt-0">
                       <h3 className="text-base font-semibold text-brand-navy">{panel.title}</h3>
-                      <p className="mt-1 text-sm leading-relaxed text-brand-navy/60">{panelLine(panel)}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-brand-navy/70">{panelLine(panel)}</p>
                     </div>
                   </li>
                 );

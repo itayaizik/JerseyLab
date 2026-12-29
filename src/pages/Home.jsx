@@ -295,7 +295,7 @@ export default function Home() {
                         <Icon className="h-5 w-5" aria-hidden="true" />
                       </span>
                       <h3 className="mt-4 text-base font-semibold text-brand-navy">{title}</h3>
-                      <p className="mt-1 text-sm leading-relaxed text-brand-navy/60">{desc}</p>
+                      <p className="mt-1 text-sm leading-relaxed text-brand-navy/70">{desc}</p>
                     </li>
                   ))}
                 </ul>

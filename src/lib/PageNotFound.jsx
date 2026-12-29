@@ -38,7 +38,7 @@ export default function PageNotFound() {
         {authChecked && isAuthenticated && user?.role === 'admin' && (
           <div className="mt-6 rounded-2xl bg-white p-4 text-start">
             <p className="text-sm font-semibold text-brand-navy">הערה למנהל</p>
-            <p className="mt-1 text-sm leading-relaxed text-brand-navy/60">ייתכן שהדף עדיין לא מומש.</p>
+            <p className="mt-1 text-sm leading-relaxed text-brand-navy/70">ייתכן שהדף עדיין לא מומש.</p>
           </div>
         )}
 
