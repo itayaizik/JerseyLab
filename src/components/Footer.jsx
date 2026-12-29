@@ -122,7 +122,7 @@ export default function Footer() {
             <Link to="/" aria-label={t('JerseyLab - דף הבית', 'JerseyLab - Home')} className="rounded-lg">
               <img src="/logo-navbar.png" alt="JerseyLab" width="391" height="128" loading="lazy" className="h-10 w-auto" />
             </Link>
-            <p dir="ltr" className="text-[11px] font-bold uppercase tracking-[0.3em] text-white/45">
+            <p dir="ltr" className="text-[11px] font-bold uppercase tracking-[0.3em] text-white/65">
               One Passion. One Lab.
             </p>
           </div>

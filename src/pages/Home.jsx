@@ -340,7 +340,7 @@ export default function Home() {
                     </div>
                     {/* Written by customers, in Hebrew. */}
                     <p lang="he" dir="rtl" className="mt-3 text-start text-[15px] leading-relaxed text-brand-navy/80">"{r.comment}"</p>
-                    <p className="mt-4 text-sm font-semibold text-brand-navy/60">{r.is_anonymous ? t('אנונימי', 'Anonymous') : (r.reviewer_name || r.name)}</p>
+                    <p className="mt-4 text-sm font-semibold text-brand-navy/70">{r.is_anonymous ? t('אנונימי', 'Anonymous') : (r.reviewer_name || r.name)}</p>
                     {/* What the review is about, and the way into it. */}
                     <OrderedRow items={reviewItems(r, reviewShirts)} className="mt-4" />
                   </li>
