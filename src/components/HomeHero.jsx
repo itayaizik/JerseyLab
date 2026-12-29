@@ -9,6 +9,9 @@ import { resized, srcSetFor } from '@/lib/imageUrl';
 // editable from ניהול > הגדרות אתר - both photos, the card's text, the link, or
 // no card at all.
 
+// The built-in phone photo in two widths.
+const HERO_MOBILE_SRCSET = '/hero-mobile-750.webp 750w, /hero-mobile.webp 1000w';
+
 export const HERO_DEFAULTS = {
   desktop: '/hero-desktop.webp',
   mobile: '/hero-mobile.webp',
@@ -85,7 +88,7 @@ export default function HomeHero({ settings = {}, ready = true }) {
               being handed a 900px file; now it picks 640 / 900 / 1200 by density. */}
           {/* React 18 only passes the lowercase attribute through. */}
           {/* eslint-disable-next-line react/no-unknown-property */}
-          <img src={resized(mobile, 900)} srcSet={srcSetFor(mobile, [640, 900, 1200])} sizes="100vw" alt="" fetchpriority="high" width="900" height="1125" className="absolute inset-0 h-full w-full object-cover" />
+          <img src={resized(mobile, 900)} srcSet={mobile === HERO_DEFAULTS.mobile ? HERO_MOBILE_SRCSET : srcSetFor(mobile, [640, 900, 1200])} sizes="100vw" alt="" fetchpriority="high" width="900" height="1125" className="absolute inset-0 h-full w-full object-cover" />
         </picture>
         )}
 

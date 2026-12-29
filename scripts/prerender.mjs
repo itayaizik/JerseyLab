@@ -245,7 +245,7 @@ function buildHead(html, { path, title, shareTitle, description, image, lang = '
     const preloads = [
       // The same addresses components/HomeHero will ask for, or the browser
       // downloads the banner twice.
-      `<link rel="preload" as="image" href="${escapeHtml(resized(hero.mobile, 900))}" media="(max-width: 767px)" fetchpriority="high" />`,
+      `<link rel="preload" as="image" href="${escapeHtml(resized(hero.mobile, 900))}" media="(max-width: 767px)" fetchpriority="high"${hero.mobile === '/hero-mobile.webp' ? ' imagesrcset="/hero-mobile-750.webp 750w, /hero-mobile.webp 1000w" imagesizes="100vw"' : ''} />`,
       `<link rel="preload" as="image" href="${escapeHtml(resized(hero.desktop, 1600))}" media="(min-width: 768px)" fetchpriority="high" />`,
     ].join('\n    ');
     out = out.replace('</head>', `    ${preloads}\n  </head>`);

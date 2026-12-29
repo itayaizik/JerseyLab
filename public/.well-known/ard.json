@@ -1,0 +1,63 @@
+{
+  "specVersion": "1.0",
+  "host": {
+    "displayName": "JerseyLab"
+  },
+  "entries": [
+    {
+      "identifier": "urn:air:jerseylab.co:docs:llms-txt",
+      "displayName": "About the shop",
+      "type": "text/plain",
+      "url": "https://www.jerseylab.co/llms.txt",
+      "description": "What is sold, how ordering works, prices and delivery.",
+      "representativeQueries": [
+        "what does JerseyLab sell",
+        "how do I order a football shirt in Israel"
+      ]
+    },
+    {
+      "identifier": "urn:air:jerseylab.co:docs:catalog",
+      "displayName": "Catalog",
+      "type": "text/html",
+      "url": "https://www.jerseylab.co/catalog",
+      "description": "Every shirt, filterable by club, national team, league, season and size.",
+      "representativeQueries": [
+        "retro football shirts in Israel",
+        "find a club shirt in my size"
+      ]
+    },
+    {
+      "identifier": "urn:air:jerseylab.co:docs:sitemap",
+      "displayName": "Sitemap",
+      "type": "application/xml",
+      "url": "https://www.jerseylab.co/sitemap.xml",
+      "description": "Every page on the site.",
+      "representativeQueries": [
+        "list all pages on JerseyLab",
+        "JerseyLab sitemap"
+      ]
+    },
+    {
+      "identifier": "urn:air:jerseylab.co:docs:size-guide",
+      "displayName": "Size guide",
+      "type": "text/html",
+      "url": "https://www.jerseylab.co/size-guide",
+      "description": "Size charts and a size calculator.",
+      "representativeQueries": [
+        "what size football shirt do I need",
+        "kids shirt size chart"
+      ]
+    },
+    {
+      "identifier": "urn:air:jerseylab.co:docs:shipping",
+      "displayName": "Shipping and cancellation",
+      "type": "text/html",
+      "url": "https://www.jerseylab.co/legal/shipping",
+      "description": "Delivery cost and times, self collection, right to cancel.",
+      "representativeQueries": [
+        "how long does delivery take",
+        "can I cancel an order"
+      ]
+    }
+  ]
+}

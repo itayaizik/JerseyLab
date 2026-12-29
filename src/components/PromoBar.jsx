@@ -1,7 +1,7 @@
 import React, { useState, useEffect, useRef, useLayoutEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { X } from 'lucide-react';
-import { base44 } from '@/api/base44Client';
+import { loadSiteSettings } from '@/lib/siteConfig';
 import { t, isEn } from '@/lib/i18n';
 
 // The strip above the header.
@@ -68,9 +68,21 @@ function wasDismissed(promo) {
 // measured; the first paint is then corrected to whatever the window needs.
 const MIN_COPIES = 3;
 
+// What the strip showed last time: the notice, false for none, null when this
+// browser has not seen the shop yet.
+const CACHE_KEY = 'jl_topbar';
+
+function readCache() {
+  try { return JSON.parse(localStorage.getItem(CACHE_KEY) || 'null'); } catch { return null; }
+}
+
+function writeCache(value) {
+  try { localStorage.setItem(CACHE_KEY, JSON.stringify(value)); } catch { /* private mode */ }
+}
+
 export default function PromoBar() {
-  const [promo, setPromo] = useState(null);
-  const [dismissed, setDismissed] = useState(false);
+  const [promo, setPromo] = useState(readCache);
+  const [dismissed, setDismissed] = useState(() => { const last = readCache(); return !!last && wasDismissed(last); });
   const [copies, setCopies] = useState(MIN_COPIES);
   const windowRef = useRef(null);
   const halfRef = useRef(null);
@@ -83,18 +95,18 @@ export default function PromoBar() {
     let cancelled = false;
     (async () => {
       try {
-        const rows = await base44.entities.SiteSetting.list('-created_date', 100);
-        if (cancelled) return;
-        const map = {};
-        rows.forEach(r => { map[r.key] = r.value; });
+        const map = await loadSiteSettings();
+        // Nothing came back: keep what is on screen.
+        if (cancelled || !Object.keys(map).length) return;
+        const hide = () => { setPromo(false); writeCache(false); };
         // Preview shows it before it is switched on, so the shop can look at
         // what it wrote without putting it in front of customers first.
-        if (!preview && map[SETTING_KEYS.active] !== 'yes') return;
+        if (!preview && map[SETTING_KEYS.active] !== 'yes') { hide(); return; }
         // The English site shows the strip only if it was also written in
         // English (the same settings with _en).
         const key = (name) => (isEn ? `${SETTING_KEYS[name]}_en` : SETTING_KEYS[name]);
         const text = (map[key('text')] || '').trim();
-        if (!text) return;
+        if (!text) { hide(); return; }
 
         const seconds = Number(map[SETTING_KEYS.speed]);
         const next = {
@@ -112,7 +124,8 @@ export default function PromoBar() {
           foreground: (map[SETTING_KEYS.foreground] || '').trim() || DEFAULT_FG,
         };
         setPromo(next);
-        if (!preview && wasDismissed(next)) setDismissed(true);
+        if (!preview) writeCache(next);
+        setDismissed(!preview && wasDismissed(next));
       } catch { /* the bar simply stays hidden */ }
     })();
     return () => { cancelled = true; };
@@ -145,6 +158,9 @@ export default function PromoBar() {
     return () => observer.disconnect();
   }, [promo, copies]);
 
+  // First visit, settings on the way: an empty strip of the same height, so
+  // nothing below it moves when the words arrive.
+  if (promo === null) return <div className="min-h-[2.75rem]" style={{ backgroundColor: DEFAULT_BG }} aria-hidden="true" />;
   if (!promo || dismissed) return null;
 
   const close = () => {

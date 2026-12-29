@@ -84,7 +84,7 @@ module.exports = {
   				'navy-dark': '#0F1D38',   // pressed states, overlays
   				orange: '#E8622A',        // the accent: buttons, highlights, badges
   				'orange-dark': '#D0551F', // hover on orange, the foot of the button gradient
-  				'orange-ink': '#C2501C',  // orange as text on white, 4.7:1 where the accent is 3.4:1
+  				'orange-ink': '#B64A18',  // orange as text on white and on orange-soft, at least 4.5:1, where the accent is 3.4:1
   				'orange-soft': '#FDF1EB', // the ground of a selected chip or option
   				cream: '#F2ECD9',         // the old page ground, kept for pages not yet redesigned
   				'cream-dark': '#E8DFC8',  // the same

@@ -333,7 +333,7 @@ export default function Home() {
                           className="h-[220px] w-full rounded-2xl bg-brand-mist object-cover transition hover:opacity-95" />
                       </button>
                     )}
-                    <div className="flex gap-0.5" aria-label={t(`${r.rating} מתוך 5`, `${r.rating} out of 5`)}>
+                    <div className="flex gap-0.5" role="img" aria-label={t(`${r.rating} מתוך 5`, `${r.rating} out of 5`)}>
                       {[1, 2, 3, 4, 5].map(s => (
                         <Star key={s} className={`h-4 w-4 ${s <= r.rating ? 'fill-brand-orange text-brand-orange' : 'text-brand-line'}`} aria-hidden="true" />
                       ))}

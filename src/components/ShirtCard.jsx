@@ -106,7 +106,7 @@ function ShirtCard({ shirt, isWishlisted, onToggleWishlist, user, eager = false,
             <span className={`font-semibold tabular-nums text-brand-navy ${featured ? 'text-lg' : 'text-[15px] sm:text-base'}`}>₪{price}</span>
             {onSale && <span className="text-sm tabular-nums text-brand-navy/40 line-through">₪{shirt.price}</span>}
           </p>
-          <p className={`mt-1 truncate text-[13px] ${local ? 'font-medium text-emerald-700' : 'text-brand-navy/50'}`}>
+          <p className={`mt-1 truncate text-[13px] ${local ? 'font-medium text-emerald-700' : 'text-brand-navy/65'}`}>
             {local
               ? t('במלאי בארץ · מגיעה עד שבוע', 'In stock in Israel · arrives within a week')
               : range ? <>{t('מידות', 'Sizes')} <span dir="ltr">{range}</span></> : ' '}

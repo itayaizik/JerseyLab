@@ -41,6 +41,11 @@ await sharp(source)
   .webp({ quality: 74, effort: 6 })
   .toFile(resolve(ROOT, 'public/hero-mobile.webp'));
 
-for (const name of ['hero-desktop.webp', 'hero-mobile.webp']) {
+await sharp(source)
+  .resize({ width: 750 })
+  .webp({ quality: 70, effort: 6 })
+  .toFile(resolve(ROOT, 'public/hero-mobile-750.webp'));
+
+for (const name of ['hero-desktop.webp', 'hero-mobile.webp', 'hero-mobile-750.webp']) {
   console.log(`  public/${name.padEnd(20)} ${(statSync(resolve(ROOT, 'public', name)).size / 1024).toFixed(0)} KB`);
 }

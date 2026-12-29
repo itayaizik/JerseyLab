@@ -25,12 +25,12 @@ const contrast = (a, b) => {
 const COLOUR_PAIRS = [
   { label: 'לבן, טקסט שחור', bg: '#FFFFFF', fg: '#1B2A4A' },
   { label: 'שחור, טקסט לבן', bg: '#1B2A4A', fg: '#FFFFFF' },
-  { label: 'כתום, טקסט לבן', bg: '#D0551F', fg: '#FFFFFF' },
-  { label: 'לבן, טקסט כתום', bg: '#FFFFFF', fg: '#D0551F' },
+  { label: 'כתום, טקסט לבן', bg: '#B64A18', fg: '#FFFFFF' },
+  { label: 'לבן, טקסט כתום', bg: '#FFFFFF', fg: '#B64A18' },
 ];
 
 function TopbarPreview(settings, setSettings) {
-  const bg = (settings.topbar_bg || '').trim() || '#D0551F';
+  const bg = (settings.topbar_bg || '').trim() || '#B64A18';
   const fg = (settings.topbar_fg || '').trim() || '#FFFFFF';
   const text = (settings.topbar_text || '').trim() || 'כאן יופיע הטקסט של הפס';
   const linkText = (settings.topbar_link_text || '').trim();
@@ -110,7 +110,7 @@ const GROUPS = [
         options: [{ value: 'rtl', label: 'מימין לשמאל (ככיוון הקריאה)' }, { value: 'ltr', label: 'משמאל לימין' }] },
       { key: 'topbar_speed', label: 'מהירות (שניות לסיבוב)', type: 'text', placeholder: '24',
         help: 'מספר גבוה = איטי יותר. בין 4 ל-300; ריק = 24.' },
-      { key: 'topbar_bg', label: 'צבע רקע', type: 'color', placeholder: '#D0551F' },
+      { key: 'topbar_bg', label: 'צבע רקע', type: 'color', placeholder: '#B64A18' },
       { key: 'topbar_fg', label: 'צבע טקסט', type: 'color', placeholder: '#FFFFFF' },
     ],
   },
